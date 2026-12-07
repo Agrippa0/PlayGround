@@ -1,0 +1,4426 @@
+{
+  "counties": [
+    {
+      "name": "London",
+      "realm": "england",
+      "duchy": "Essex",
+      "kingdom": "England",
+      "lon": -0.12,
+      "lat": 51.51,
+      "terrain": "farmland",
+      "dev": 8
+    },
+    {
+      "name": "Winchester",
+      "realm": "england",
+      "duchy": "Wessex",
+      "kingdom": "England",
+      "lon": -1.31,
+      "lat": 51.06,
+      "terrain": "farmland",
+      "dev": 7
+    },
+    {
+      "name": "Canterbury",
+      "realm": "england",
+      "duchy": "Kent",
+      "kingdom": "England",
+      "lon": 1.08,
+      "lat": 51.28,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Exeter",
+      "realm": "england",
+      "duchy": "Wessex",
+      "kingdom": "England",
+      "lon": -3.53,
+      "lat": 50.72,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Salisbury",
+      "realm": "england",
+      "duchy": "Wessex",
+      "kingdom": "England",
+      "lon": -1.79,
+      "lat": 51.07,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Truro",
+      "realm": "england",
+      "duchy": "Cornwall",
+      "kingdom": "England",
+      "lon": -5.05,
+      "lat": 50.26,
+      "terrain": "hills",
+      "dev": 3,
+      "culture": "cornish"
+    },
+    {
+      "name": "Gloucester",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -2.24,
+      "lat": 51.86,
+      "terrain": "forest",
+      "dev": 5
+    },
+    {
+      "name": "Oxford",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -1.26,
+      "lat": 51.75,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Hereford",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -2.72,
+      "lat": 52.06,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Shrewsbury",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -2.75,
+      "lat": 52.71,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Chester",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -2.89,
+      "lat": 53.19,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Derby",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -1.48,
+      "lat": 52.92,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Leicester",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -1.13,
+      "lat": 52.63,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Warwick",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -1.59,
+      "lat": 52.28,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Worcester",
+      "realm": "england",
+      "duchy": "Mercia",
+      "kingdom": "England",
+      "lon": -2.22,
+      "lat": 52.19,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Norwich",
+      "realm": "england",
+      "duchy": "East Anglia",
+      "kingdom": "England",
+      "lon": 1.3,
+      "lat": 52.63,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Lincoln",
+      "realm": "england",
+      "duchy": "East Anglia",
+      "kingdom": "England",
+      "lon": -0.54,
+      "lat": 53.23,
+      "terrain": "marsh",
+      "dev": 4
+    },
+    {
+      "name": "Cambridge",
+      "realm": "england",
+      "duchy": "East Anglia",
+      "kingdom": "England",
+      "lon": 0.12,
+      "lat": 52.2,
+      "terrain": "marsh",
+      "dev": 5
+    },
+    {
+      "name": "Northampton",
+      "realm": "england",
+      "duchy": "East Anglia",
+      "kingdom": "England",
+      "lon": -0.9,
+      "lat": 52.24,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "York",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -1.08,
+      "lat": 53.96,
+      "terrain": "plains",
+      "dev": 7
+    },
+    {
+      "name": "Durham",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -1.58,
+      "lat": 54.78,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Lancaster",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -2.8,
+      "lat": 54.05,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Carlisle",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -2.93,
+      "lat": 54.89,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Nottingham",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -1.15,
+      "lat": 52.95,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Scarborough",
+      "realm": "england",
+      "duchy": "York",
+      "kingdom": "England",
+      "lon": -0.4,
+      "lat": 54.28,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Bangor",
+      "realm": "wales",
+      "duchy": "Gwynedd",
+      "kingdom": "Wales",
+      "lon": -4.13,
+      "lat": 53.23,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Welshpool",
+      "realm": "wales",
+      "duchy": "Powys",
+      "kingdom": "Wales",
+      "lon": -3.15,
+      "lat": 52.66,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Carmarthen",
+      "realm": "wales",
+      "duchy": "Deheubarth",
+      "kingdom": "Wales",
+      "lon": -4.31,
+      "lat": 51.86,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Cardiff",
+      "realm": "wales",
+      "duchy": "Morgannwg",
+      "kingdom": "Wales",
+      "lon": -3.18,
+      "lat": 51.48,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Edinburgh",
+      "realm": "scotland",
+      "duchy": "Lothian",
+      "kingdom": "Scotland",
+      "lon": -3.19,
+      "lat": 55.95,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Glasgow",
+      "realm": "scotland",
+      "duchy": "Strathclyde",
+      "kingdom": "Scotland",
+      "lon": -4.25,
+      "lat": 55.86,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "St Andrews",
+      "realm": "scotland",
+      "duchy": "Fife",
+      "kingdom": "Scotland",
+      "lon": -2.8,
+      "lat": 56.34,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Inverness",
+      "realm": "scotland",
+      "duchy": "Moray",
+      "kingdom": "Scotland",
+      "lon": -4.22,
+      "lat": 57.48,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Oban",
+      "realm": "scotland",
+      "duchy": "Argyll",
+      "kingdom": "Scotland",
+      "lon": -5.47,
+      "lat": 56.41,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Dumfries",
+      "realm": "scotland",
+      "duchy": "Galloway",
+      "kingdom": "Scotland",
+      "lon": -3.61,
+      "lat": 55.07,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Dublin",
+      "realm": "leinster",
+      "duchy": "Leinster",
+      "kingdom": "Leinster",
+      "lon": -6.26,
+      "lat": 53.35,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Ferns",
+      "realm": "leinster",
+      "duchy": "Leinster",
+      "kingdom": "Leinster",
+      "lon": -6.49,
+      "lat": 52.59,
+      "terrain": "farmland",
+      "dev": 3
+    },
+    {
+      "name": "Trim",
+      "realm": "meath",
+      "duchy": "Meath",
+      "kingdom": "Meath",
+      "lon": -6.79,
+      "lat": 53.55,
+      "terrain": "farmland",
+      "dev": 3
+    },
+    {
+      "name": "Cashel",
+      "realm": "munster",
+      "duchy": "Munster",
+      "kingdom": "Munster",
+      "lon": -7.89,
+      "lat": 52.52,
+      "terrain": "farmland",
+      "dev": 3
+    },
+    {
+      "name": "Cork",
+      "realm": "munster",
+      "duchy": "Munster",
+      "kingdom": "Munster",
+      "lon": -8.47,
+      "lat": 51.9,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Tuam",
+      "realm": "connacht",
+      "duchy": "Connacht",
+      "kingdom": "Connacht",
+      "lon": -8.85,
+      "lat": 53.52,
+      "terrain": "hills",
+      "dev": 2
+    },
+    {
+      "name": "Sligo",
+      "realm": "connacht",
+      "duchy": "Connacht",
+      "kingdom": "Connacht",
+      "lon": -8.47,
+      "lat": 54.27,
+      "terrain": "hills",
+      "dev": 2
+    },
+    {
+      "name": "Armagh",
+      "realm": "ulster",
+      "duchy": "Ulster",
+      "kingdom": "Ulster",
+      "lon": -6.65,
+      "lat": 54.35,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Donegal",
+      "realm": "ulster",
+      "duchy": "Ulster",
+      "kingdom": "Ulster",
+      "lon": -8.11,
+      "lat": 54.65,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Paris",
+      "realm": "france",
+      "duchy": "Isle-de-France",
+      "kingdom": "France",
+      "lon": 2.35,
+      "lat": 48.86,
+      "terrain": "farmland",
+      "dev": 8
+    },
+    {
+      "name": "Senlis",
+      "realm": "france",
+      "duchy": "Isle-de-France",
+      "kingdom": "France",
+      "lon": 2.58,
+      "lat": 49.21,
+      "terrain": "forest",
+      "dev": 5
+    },
+    {
+      "name": "Melun",
+      "realm": "france",
+      "duchy": "Isle-de-France",
+      "kingdom": "France",
+      "lon": 2.66,
+      "lat": 48.54,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Orleans",
+      "realm": "france",
+      "duchy": "Orleans",
+      "kingdom": "France",
+      "lon": 1.9,
+      "lat": 47.9,
+      "terrain": "farmland",
+      "dev": 6
+    },
+    {
+      "name": "Chartres",
+      "realm": "france",
+      "duchy": "Orleans",
+      "kingdom": "France",
+      "lon": 1.49,
+      "lat": 48.45,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Blois",
+      "realm": "france",
+      "duchy": "Orleans",
+      "kingdom": "France",
+      "lon": 1.33,
+      "lat": 47.59,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Troyes",
+      "realm": "france",
+      "duchy": "Champagne",
+      "kingdom": "France",
+      "lon": 4.08,
+      "lat": 48.3,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Reims",
+      "realm": "france",
+      "duchy": "Champagne",
+      "kingdom": "France",
+      "lon": 4.03,
+      "lat": 49.26,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Chalons",
+      "realm": "france",
+      "duchy": "Champagne",
+      "kingdom": "France",
+      "lon": 4.37,
+      "lat": 48.96,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Amiens",
+      "realm": "france",
+      "duchy": "Vermandois",
+      "kingdom": "France",
+      "lon": 2.3,
+      "lat": 49.89,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Laon",
+      "realm": "france",
+      "duchy": "Vermandois",
+      "kingdom": "France",
+      "lon": 3.62,
+      "lat": 49.56,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Beauvais",
+      "realm": "france",
+      "duchy": "Vermandois",
+      "kingdom": "France",
+      "lon": 2.08,
+      "lat": 49.43,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Bourges",
+      "realm": "france",
+      "duchy": "Berry",
+      "kingdom": "France",
+      "lon": 2.4,
+      "lat": 47.08,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Issoudun",
+      "realm": "france",
+      "duchy": "Berry",
+      "kingdom": "France",
+      "lon": 1.99,
+      "lat": 46.95,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Nevers",
+      "realm": "france",
+      "duchy": "Nivernais",
+      "kingdom": "France",
+      "lon": 3.16,
+      "lat": 46.99,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Rouen",
+      "realm": "normandy",
+      "duchy": "Normandy",
+      "kingdom": "France",
+      "lon": 1.1,
+      "lat": 49.44,
+      "terrain": "farmland",
+      "dev": 6
+    },
+    {
+      "name": "Caen",
+      "realm": "normandy",
+      "duchy": "Normandy",
+      "kingdom": "France",
+      "lon": -0.37,
+      "lat": 49.18,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Coutances",
+      "realm": "normandy",
+      "duchy": "Normandy",
+      "kingdom": "France",
+      "lon": -1.44,
+      "lat": 49.05,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Evreux",
+      "realm": "normandy",
+      "duchy": "Normandy",
+      "kingdom": "France",
+      "lon": 1.15,
+      "lat": 49.02,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Bayeux",
+      "realm": "normandy",
+      "duchy": "Normandy",
+      "kingdom": "France",
+      "lon": -0.7,
+      "lat": 49.28,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Bruges",
+      "realm": "flanders",
+      "duchy": "Flanders",
+      "kingdom": "France",
+      "lon": 3.22,
+      "lat": 51.21,
+      "terrain": "marsh",
+      "dev": 7
+    },
+    {
+      "name": "Ghent",
+      "realm": "flanders",
+      "duchy": "Flanders",
+      "kingdom": "France",
+      "lon": 3.72,
+      "lat": 51.05,
+      "terrain": "marsh",
+      "dev": 6
+    },
+    {
+      "name": "Arras",
+      "realm": "flanders",
+      "duchy": "Flanders",
+      "kingdom": "France",
+      "lon": 2.78,
+      "lat": 50.29,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Lille",
+      "realm": "flanders",
+      "duchy": "Flanders",
+      "kingdom": "France",
+      "lon": 3.06,
+      "lat": 50.63,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Rennes",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -1.68,
+      "lat": 48.11,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Nantes",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -1.55,
+      "lat": 47.22,
+      "terrain": "marsh",
+      "dev": 4
+    },
+    {
+      "name": "Brest",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -4.49,
+      "lat": 48.39,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Quimper",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -4.1,
+      "lat": 47.99,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Angers",
+      "realm": "anjou",
+      "duchy": "Anjou",
+      "kingdom": "France",
+      "lon": -0.55,
+      "lat": 47.47,
+      "terrain": "farmland",
+      "dev": 5
+    },
+    {
+      "name": "Tours",
+      "realm": "anjou",
+      "duchy": "Anjou",
+      "kingdom": "France",
+      "lon": 0.69,
+      "lat": 47.39,
+      "terrain": "farmland",
+      "dev": 5
+    },
+    {
+      "name": "Le Mans",
+      "realm": "anjou",
+      "duchy": "Anjou",
+      "kingdom": "France",
+      "lon": 0.2,
+      "lat": 48,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Poitiers",
+      "realm": "aquitaine",
+      "duchy": "Poitou",
+      "kingdom": "France",
+      "lon": 0.34,
+      "lat": 46.58,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Niort",
+      "realm": "aquitaine",
+      "duchy": "Poitou",
+      "kingdom": "France",
+      "lon": -0.46,
+      "lat": 46.32,
+      "terrain": "marsh",
+      "dev": 3
+    },
+    {
+      "name": "Limoges",
+      "realm": "aquitaine",
+      "duchy": "Limousin",
+      "kingdom": "France",
+      "lon": 1.26,
+      "lat": 45.83,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Tulle",
+      "realm": "aquitaine",
+      "duchy": "Limousin",
+      "kingdom": "France",
+      "lon": 1.77,
+      "lat": 45.27,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Angouleme",
+      "realm": "aquitaine",
+      "duchy": "Angouleme",
+      "kingdom": "France",
+      "lon": 0.16,
+      "lat": 45.65,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Perigueux",
+      "realm": "aquitaine",
+      "duchy": "Angouleme",
+      "kingdom": "France",
+      "lon": 0.72,
+      "lat": 45.19,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Bordeaux",
+      "realm": "aquitaine",
+      "duchy": "Gascony",
+      "kingdom": "France",
+      "lon": -0.58,
+      "lat": 44.84,
+      "terrain": "farmland",
+      "dev": 7
+    },
+    {
+      "name": "Agen",
+      "realm": "aquitaine",
+      "duchy": "Gascony",
+      "kingdom": "France",
+      "lon": 0.62,
+      "lat": 44.2,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Dax",
+      "realm": "aquitaine",
+      "duchy": "Gascony",
+      "kingdom": "France",
+      "lon": -1.05,
+      "lat": 43.71,
+      "terrain": "marsh",
+      "dev": 3
+    },
+    {
+      "name": "Bayonne",
+      "realm": "aquitaine",
+      "duchy": "Gascony",
+      "kingdom": "France",
+      "lon": -1.47,
+      "lat": 43.49,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Auch",
+      "realm": "aquitaine",
+      "duchy": "Gascony",
+      "kingdom": "France",
+      "lon": 0.59,
+      "lat": 43.65,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Clermont",
+      "realm": "aquitaine",
+      "duchy": "Auvergne",
+      "kingdom": "France",
+      "lon": 3.08,
+      "lat": 45.78,
+      "terrain": "mountains",
+      "dev": 4
+    },
+    {
+      "name": "Rodez",
+      "realm": "aquitaine",
+      "duchy": "Auvergne",
+      "kingdom": "France",
+      "lon": 2.57,
+      "lat": 44.35,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Toulouse",
+      "realm": "toulouse",
+      "duchy": "Toulouse",
+      "kingdom": "France",
+      "lon": 1.44,
+      "lat": 43.6,
+      "terrain": "farmland",
+      "dev": 6
+    },
+    {
+      "name": "Carcassonne",
+      "realm": "toulouse",
+      "duchy": "Toulouse",
+      "kingdom": "France",
+      "lon": 2.35,
+      "lat": 43.21,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Narbonne",
+      "realm": "toulouse",
+      "duchy": "Toulouse",
+      "kingdom": "France",
+      "lon": 3,
+      "lat": 43.18,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Dijon",
+      "realm": "burgundy",
+      "duchy": "Burgundy",
+      "kingdom": "France",
+      "lon": 5.04,
+      "lat": 47.32,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Autun",
+      "realm": "burgundy",
+      "duchy": "Burgundy",
+      "kingdom": "France",
+      "lon": 4.3,
+      "lat": 46.95,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Macon",
+      "realm": "burgundy",
+      "duchy": "Burgundy",
+      "kingdom": "France",
+      "lon": 4.83,
+      "lat": 46.31,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Marseille",
+      "realm": "provence",
+      "duchy": "Provence",
+      "kingdom": "Arles",
+      "lon": 5.37,
+      "lat": 43.3,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Aix",
+      "realm": "provence",
+      "duchy": "Provence",
+      "kingdom": "Arles",
+      "lon": 5.45,
+      "lat": 43.53,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Nice",
+      "realm": "provence",
+      "duchy": "Provence",
+      "kingdom": "Arles",
+      "lon": 7.27,
+      "lat": 43.7,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Cologne",
+      "realm": "hre",
+      "duchy": "Lower Lorraine",
+      "kingdom": "Germany",
+      "lon": 6.96,
+      "lat": 50.94,
+      "terrain": "plains",
+      "dev": 7
+    },
+    {
+      "name": "Aachen",
+      "realm": "hre",
+      "duchy": "Lower Lorraine",
+      "kingdom": "Germany",
+      "lon": 6.08,
+      "lat": 50.78,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Liege",
+      "realm": "hre",
+      "duchy": "Lower Lorraine",
+      "kingdom": "Germany",
+      "lon": 5.57,
+      "lat": 50.63,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Metz",
+      "realm": "hre",
+      "duchy": "Upper Lorraine",
+      "kingdom": "Germany",
+      "lon": 6.18,
+      "lat": 49.12,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Nancy",
+      "realm": "hre",
+      "duchy": "Upper Lorraine",
+      "kingdom": "Germany",
+      "lon": 6.18,
+      "lat": 48.69,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Verdun",
+      "realm": "hre",
+      "duchy": "Upper Lorraine",
+      "kingdom": "Germany",
+      "lon": 5.38,
+      "lat": 49.16,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Bremen",
+      "realm": "hre",
+      "duchy": "Saxony",
+      "kingdom": "Germany",
+      "lon": 8.81,
+      "lat": 53.08,
+      "terrain": "marsh",
+      "dev": 5
+    },
+    {
+      "name": "Hamburg",
+      "realm": "hre",
+      "duchy": "Saxony",
+      "kingdom": "Germany",
+      "lon": 9.99,
+      "lat": 53.55,
+      "terrain": "marsh",
+      "dev": 5
+    },
+    {
+      "name": "Magdeburg",
+      "realm": "hre",
+      "duchy": "Saxony",
+      "kingdom": "Germany",
+      "lon": 11.64,
+      "lat": 52.13,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Brunswick",
+      "realm": "hre",
+      "duchy": "Saxony",
+      "kingdom": "Germany",
+      "lon": 10.52,
+      "lat": 52.27,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Lubeck",
+      "realm": "hre",
+      "duchy": "Saxony",
+      "kingdom": "Germany",
+      "lon": 10.69,
+      "lat": 53.87,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Erfurt",
+      "realm": "hre",
+      "duchy": "Thuringia",
+      "kingdom": "Germany",
+      "lon": 11.03,
+      "lat": 50.98,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Meissen",
+      "realm": "hre",
+      "duchy": "Thuringia",
+      "kingdom": "Germany",
+      "lon": 13.47,
+      "lat": 51.15,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Wurzburg",
+      "realm": "hre",
+      "duchy": "Franconia",
+      "kingdom": "Germany",
+      "lon": 9.95,
+      "lat": 49.79,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Nuremberg",
+      "realm": "hre",
+      "duchy": "Franconia",
+      "kingdom": "Germany",
+      "lon": 11.08,
+      "lat": 49.45,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Bamberg",
+      "realm": "hre",
+      "duchy": "Franconia",
+      "kingdom": "Germany",
+      "lon": 10.89,
+      "lat": 49.89,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Frankfurt",
+      "realm": "hre",
+      "duchy": "Franconia",
+      "kingdom": "Germany",
+      "lon": 8.68,
+      "lat": 50.11,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Stuttgart",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 9.18,
+      "lat": 48.78,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Augsburg",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 10.9,
+      "lat": 48.37,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Konstanz",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 9.18,
+      "lat": 47.66,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Zurich",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 8.54,
+      "lat": 47.37,
+      "terrain": "mountains",
+      "dev": 4
+    },
+    {
+      "name": "Munich",
+      "realm": "hre",
+      "duchy": "Bavaria",
+      "kingdom": "Germany",
+      "lon": 11.58,
+      "lat": 48.14,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Regensburg",
+      "realm": "hre",
+      "duchy": "Bavaria",
+      "kingdom": "Germany",
+      "lon": 12.1,
+      "lat": 49.02,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Passau",
+      "realm": "hre",
+      "duchy": "Bavaria",
+      "kingdom": "Germany",
+      "lon": 13.43,
+      "lat": 48.57,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Salzburg",
+      "realm": "hre",
+      "duchy": "Bavaria",
+      "kingdom": "Germany",
+      "lon": 13.05,
+      "lat": 47.81,
+      "terrain": "mountains",
+      "dev": 4
+    },
+    {
+      "name": "Vienna",
+      "realm": "hre",
+      "duchy": "Austria",
+      "kingdom": "Germany",
+      "lon": 16.37,
+      "lat": 48.21,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Linz",
+      "realm": "hre",
+      "duchy": "Austria",
+      "kingdom": "Germany",
+      "lon": 14.29,
+      "lat": 48.31,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Klagenfurt",
+      "realm": "hre",
+      "duchy": "Carinthia",
+      "kingdom": "Germany",
+      "lon": 14.31,
+      "lat": 46.64,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Aquileia",
+      "realm": "hre",
+      "duchy": "Carinthia",
+      "kingdom": "Italy",
+      "lon": 13.37,
+      "lat": 45.77,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Strasbourg",
+      "realm": "hre",
+      "duchy": "Alsace",
+      "kingdom": "Germany",
+      "lon": 7.75,
+      "lat": 48.57,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Basel",
+      "realm": "hre",
+      "duchy": "Alsace",
+      "kingdom": "Germany",
+      "lon": 7.59,
+      "lat": 47.56,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Chambery",
+      "realm": "hre",
+      "duchy": "Savoy",
+      "kingdom": "Arles",
+      "lon": 5.92,
+      "lat": 45.56,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Geneva",
+      "realm": "hre",
+      "duchy": "Savoy",
+      "kingdom": "Arles",
+      "lon": 6.14,
+      "lat": 46.2,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Besancon",
+      "realm": "hre",
+      "duchy": "Franche-Comte",
+      "kingdom": "Arles",
+      "lon": 6.02,
+      "lat": 47.24,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Dole",
+      "realm": "hre",
+      "duchy": "Franche-Comte",
+      "kingdom": "Arles",
+      "lon": 5.49,
+      "lat": 47.09,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Milan",
+      "realm": "hre",
+      "duchy": "Lombardy",
+      "kingdom": "Italy",
+      "lon": 9.19,
+      "lat": 45.46,
+      "terrain": "plains",
+      "dev": 7
+    },
+    {
+      "name": "Pavia",
+      "realm": "hre",
+      "duchy": "Lombardy",
+      "kingdom": "Italy",
+      "lon": 9.16,
+      "lat": 45.18,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Como",
+      "realm": "hre",
+      "duchy": "Lombardy",
+      "kingdom": "Italy",
+      "lon": 9.09,
+      "lat": 45.81,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Trent",
+      "realm": "hre",
+      "duchy": "Trent",
+      "kingdom": "Italy",
+      "lon": 11.12,
+      "lat": 46.07,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Berlin",
+      "realm": "hre",
+      "duchy": "Brandenburg",
+      "kingdom": "Germany",
+      "lon": 13.4,
+      "lat": 52.52,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Brandenburg",
+      "realm": "hre",
+      "duchy": "Brandenburg",
+      "kingdom": "Germany",
+      "lon": 12.53,
+      "lat": 52.41,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Schwerin",
+      "realm": "hre",
+      "duchy": "Mecklenburg",
+      "kingdom": "Germany",
+      "lon": 11.41,
+      "lat": 53.63,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Rostock",
+      "realm": "hre",
+      "duchy": "Mecklenburg",
+      "kingdom": "Germany",
+      "lon": 12.14,
+      "lat": 54.09,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Kiel",
+      "realm": "hre",
+      "duchy": "Holstein",
+      "kingdom": "Germany",
+      "lon": 10.14,
+      "lat": 54.32,
+      "terrain": "marsh",
+      "dev": 3
+    },
+    {
+      "name": "Szczecin",
+      "realm": "hre",
+      "duchy": "Pomerania",
+      "kingdom": "Germany",
+      "lon": 14.55,
+      "lat": 53.43,
+      "terrain": "marsh",
+      "dev": 3
+    },
+    {
+      "name": "Prague",
+      "realm": "bohemia",
+      "duchy": "Bohemia",
+      "kingdom": "Bohemia",
+      "lon": 14.44,
+      "lat": 50.08,
+      "terrain": "hills",
+      "dev": 6
+    },
+    {
+      "name": "Pilsen",
+      "realm": "bohemia",
+      "duchy": "Bohemia",
+      "kingdom": "Bohemia",
+      "lon": 13.38,
+      "lat": 49.74,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Olomouc",
+      "realm": "bohemia",
+      "duchy": "Moravia",
+      "kingdom": "Bohemia",
+      "lon": 17.25,
+      "lat": 49.59,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Brno",
+      "realm": "bohemia",
+      "duchy": "Moravia",
+      "kingdom": "Bohemia",
+      "lon": 16.61,
+      "lat": 49.2,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Poznan",
+      "realm": "poland",
+      "duchy": "Greater Poland",
+      "kingdom": "Poland",
+      "lon": 16.93,
+      "lat": 52.41,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Gniezno",
+      "realm": "poland",
+      "duchy": "Greater Poland",
+      "kingdom": "Poland",
+      "lon": 17.58,
+      "lat": 52.53,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Krakow",
+      "realm": "poland",
+      "duchy": "Lesser Poland",
+      "kingdom": "Poland",
+      "lon": 19.94,
+      "lat": 50.06,
+      "terrain": "plains",
+      "dev": 6
+    },
+    {
+      "name": "Sandomierz",
+      "realm": "poland",
+      "duchy": "Lesser Poland",
+      "kingdom": "Poland",
+      "lon": 21.75,
+      "lat": 50.68,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Plock",
+      "realm": "poland",
+      "duchy": "Masovia",
+      "kingdom": "Poland",
+      "lon": 19.71,
+      "lat": 52.55,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Warsaw",
+      "realm": "poland",
+      "duchy": "Masovia",
+      "kingdom": "Poland",
+      "lon": 21.01,
+      "lat": 52.23,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Wroclaw",
+      "realm": "poland",
+      "duchy": "Silesia",
+      "kingdom": "Poland",
+      "lon": 17.03,
+      "lat": 51.11,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Opole",
+      "realm": "poland",
+      "duchy": "Silesia",
+      "kingdom": "Poland",
+      "lon": 17.93,
+      "lat": 50.67,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Gdansk",
+      "realm": "poland",
+      "duchy": "Pomerelia",
+      "kingdom": "Poland",
+      "lon": 18.65,
+      "lat": 54.35,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Roskilde",
+      "realm": "denmark",
+      "duchy": "Zealand",
+      "kingdom": "Denmark",
+      "lon": 12.08,
+      "lat": 55.64,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Odense",
+      "realm": "denmark",
+      "duchy": "Jutland",
+      "kingdom": "Denmark",
+      "lon": 10.39,
+      "lat": 55.4,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Viborg",
+      "realm": "denmark",
+      "duchy": "Jutland",
+      "kingdom": "Denmark",
+      "lon": 9.4,
+      "lat": 56.45,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Lund",
+      "realm": "denmark",
+      "duchy": "Skane",
+      "kingdom": "Denmark",
+      "lon": 13.19,
+      "lat": 55.7,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Oslo",
+      "realm": "norway",
+      "duchy": "Viken",
+      "kingdom": "Norway",
+      "lon": 10.75,
+      "lat": 59.91,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Bergen",
+      "realm": "norway",
+      "duchy": "Vestland",
+      "kingdom": "Norway",
+      "lon": 5.32,
+      "lat": 60.39,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Trondheim",
+      "realm": "norway",
+      "duchy": "Trondelag",
+      "kingdom": "Norway",
+      "lon": 10.4,
+      "lat": 63.43,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Stavanger",
+      "realm": "norway",
+      "duchy": "Vestland",
+      "kingdom": "Norway",
+      "lon": 5.73,
+      "lat": 58.97,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Uppsala",
+      "realm": "sweden",
+      "duchy": "Svealand",
+      "kingdom": "Sweden",
+      "lon": 17.64,
+      "lat": 59.86,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Stockholm",
+      "realm": "sweden",
+      "duchy": "Svealand",
+      "kingdom": "Sweden",
+      "lon": 18.07,
+      "lat": 59.33,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Skara",
+      "realm": "sweden",
+      "duchy": "Gotaland",
+      "kingdom": "Sweden",
+      "lon": 13.44,
+      "lat": 58.39,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Linkoping",
+      "realm": "sweden",
+      "duchy": "Gotaland",
+      "kingdom": "Sweden",
+      "lon": 15.62,
+      "lat": 58.41,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Visby",
+      "realm": "sweden",
+      "duchy": "Gotland",
+      "kingdom": "Sweden",
+      "lon": 18.3,
+      "lat": 57.64,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Turku",
+      "realm": "finland",
+      "duchy": "Finland",
+      "kingdom": "Finland",
+      "lon": 22.27,
+      "lat": 60.45,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Tavastehus",
+      "realm": "finland",
+      "duchy": "Finland",
+      "kingdom": "Finland",
+      "lon": 24.46,
+      "lat": 61,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Tallinn",
+      "realm": "estonia",
+      "duchy": "Estonia",
+      "kingdom": "Estonia",
+      "lon": 24.75,
+      "lat": 59.44,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Tartu",
+      "realm": "estonia",
+      "duchy": "Estonia",
+      "kingdom": "Estonia",
+      "lon": 26.72,
+      "lat": 58.38,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Riga",
+      "realm": "livonia",
+      "duchy": "Livonia",
+      "kingdom": "Livonia",
+      "lon": 24.11,
+      "lat": 56.95,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Vilnius",
+      "realm": "lithuania",
+      "duchy": "Lithuania",
+      "kingdom": "Lithuania",
+      "lon": 25.28,
+      "lat": 54.69,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Kaunas",
+      "realm": "lithuania",
+      "duchy": "Lithuania",
+      "kingdom": "Lithuania",
+      "lon": 23.9,
+      "lat": 54.9,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Konigsberg",
+      "realm": "prussia",
+      "duchy": "Prussia",
+      "kingdom": "Prussia",
+      "lon": 20.51,
+      "lat": 54.71,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Marienwerder",
+      "realm": "prussia",
+      "duchy": "Prussia",
+      "kingdom": "Prussia",
+      "lon": 18.93,
+      "lat": 53.73,
+      "terrain": "plains",
+      "dev": 2
+    },
+    {
+      "name": "Esztergom",
+      "realm": "hungary",
+      "duchy": "Esztergom",
+      "kingdom": "Hungary",
+      "lon": 18.74,
+      "lat": 47.79,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Szekesfehervar",
+      "realm": "hungary",
+      "duchy": "Pannonia",
+      "kingdom": "Hungary",
+      "lon": 18.41,
+      "lat": 47.19,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Pecs",
+      "realm": "hungary",
+      "duchy": "Pannonia",
+      "kingdom": "Hungary",
+      "lon": 18.23,
+      "lat": 46.07,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Gyor",
+      "realm": "hungary",
+      "duchy": "Pannonia",
+      "kingdom": "Hungary",
+      "lon": 17.63,
+      "lat": 47.68,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Cluj",
+      "realm": "hungary",
+      "duchy": "Transylvania",
+      "kingdom": "Hungary",
+      "lon": 23.6,
+      "lat": 46.77,
+      "terrain": "hills",
+      "dev": 3,
+      "culture": "vlach"
+    },
+    {
+      "name": "Oradea",
+      "realm": "hungary",
+      "duchy": "Transylvania",
+      "kingdom": "Hungary",
+      "lon": 21.93,
+      "lat": 47.06,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Zagreb",
+      "realm": "croatia",
+      "duchy": "Slavonia",
+      "kingdom": "Croatia",
+      "lon": 15.98,
+      "lat": 45.81,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Zadar",
+      "realm": "croatia",
+      "duchy": "Dalmatia",
+      "kingdom": "Croatia",
+      "lon": 15.23,
+      "lat": 44.12,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Split",
+      "realm": "croatia",
+      "duchy": "Dalmatia",
+      "kingdom": "Croatia",
+      "lon": 16.44,
+      "lat": 43.51,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Ras",
+      "realm": "serbia",
+      "duchy": "Raska",
+      "kingdom": "Serbia",
+      "lon": 20.42,
+      "lat": 43.11,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Belgrade",
+      "realm": "serbia",
+      "duchy": "Raska",
+      "kingdom": "Serbia",
+      "lon": 20.46,
+      "lat": 44.82,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Nis",
+      "realm": "serbia",
+      "duchy": "Raska",
+      "kingdom": "Serbia",
+      "lon": 21.9,
+      "lat": 43.32,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Bar",
+      "realm": "serbia",
+      "duchy": "Dioclea",
+      "kingdom": "Serbia",
+      "lon": 19.1,
+      "lat": 42.09,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Sarajevo",
+      "realm": "serbia",
+      "duchy": "Bosnia",
+      "kingdom": "Serbia",
+      "lon": 18.41,
+      "lat": 43.86,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Preslav",
+      "realm": "bulgaria",
+      "duchy": "Bulgaria",
+      "kingdom": "Bulgaria",
+      "lon": 26.81,
+      "lat": 43.16,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Sofia",
+      "realm": "bulgaria",
+      "duchy": "Bulgaria",
+      "kingdom": "Bulgaria",
+      "lon": 23.32,
+      "lat": 42.7,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Vidin",
+      "realm": "bulgaria",
+      "duchy": "Bulgaria",
+      "kingdom": "Bulgaria",
+      "lon": 22.88,
+      "lat": 43.99,
+      "terrain": "plains",
+      "dev": 2
+    },
+    {
+      "name": "Constantinople",
+      "realm": "byzantium",
+      "duchy": "Thrace",
+      "kingdom": "Thrace",
+      "lon": 28.98,
+      "lat": 41.01,
+      "terrain": "coast",
+      "dev": 10
+    },
+    {
+      "name": "Adrianople",
+      "realm": "byzantium",
+      "duchy": "Thrace",
+      "kingdom": "Thrace",
+      "lon": 26.56,
+      "lat": 41.68,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Thessalonica",
+      "realm": "byzantium",
+      "duchy": "Macedonia",
+      "kingdom": "Hellas",
+      "lon": 22.94,
+      "lat": 40.64,
+      "terrain": "coast",
+      "dev": 6
+    },
+    {
+      "name": "Athens",
+      "realm": "byzantium",
+      "duchy": "Hellas",
+      "kingdom": "Hellas",
+      "lon": 23.73,
+      "lat": 37.98,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Corinth",
+      "realm": "byzantium",
+      "duchy": "Hellas",
+      "kingdom": "Hellas",
+      "lon": 22.93,
+      "lat": 37.94,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Dyrrachium",
+      "realm": "byzantium",
+      "duchy": "Epirus",
+      "kingdom": "Epirus",
+      "lon": 19.45,
+      "lat": 41.32,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Ioannina",
+      "realm": "byzantium",
+      "duchy": "Epirus",
+      "kingdom": "Epirus",
+      "lon": 20.85,
+      "lat": 39.66,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Nicaea",
+      "realm": "byzantium",
+      "duchy": "Bithynia",
+      "kingdom": "Anatolia",
+      "lon": 29.72,
+      "lat": 40.43,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Nicomedia",
+      "realm": "byzantium",
+      "duchy": "Bithynia",
+      "kingdom": "Anatolia",
+      "lon": 29.92,
+      "lat": 40.77,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Smyrna",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 27.14,
+      "lat": 38.42,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Attalia",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 30.7,
+      "lat": 36.9,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Trebizond",
+      "realm": "byzantium",
+      "duchy": "Chaldia",
+      "kingdom": "Anatolia",
+      "lon": 39.72,
+      "lat": 41,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Nicosia",
+      "realm": "byzantium",
+      "duchy": "Cyprus",
+      "kingdom": "Cyprus",
+      "lon": 33.36,
+      "lat": 35.17,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Candia",
+      "realm": "byzantium",
+      "duchy": "Crete",
+      "kingdom": "Crete",
+      "lon": 25.13,
+      "lat": 35.34,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Rhodes",
+      "realm": "byzantium",
+      "duchy": "Rhodes",
+      "kingdom": "Crete",
+      "lon": 28.22,
+      "lat": 36.43,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Tarsus",
+      "realm": "byzantium",
+      "duchy": "Cilicia",
+      "kingdom": "Anatolia",
+      "lon": 34.9,
+      "lat": 36.92,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Adana",
+      "realm": "byzantium",
+      "duchy": "Cilicia",
+      "kingdom": "Anatolia",
+      "lon": 35.32,
+      "lat": 37,
+      "terrain": "plains",
+      "dev": 2
+    },
+    {
+      "name": "Tbilisi",
+      "realm": "georgia",
+      "duchy": "Kartli",
+      "kingdom": "Georgia",
+      "lon": 44.79,
+      "lat": 41.72,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Kutaisi",
+      "realm": "georgia",
+      "duchy": "Abkhazia",
+      "kingdom": "Georgia",
+      "lon": 42.7,
+      "lat": 42.27,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Ani",
+      "realm": "armenia",
+      "duchy": "Armenia",
+      "kingdom": "Armenia",
+      "lon": 43.57,
+      "lat": 40.51,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Van",
+      "realm": "armenia",
+      "duchy": "Armenia",
+      "kingdom": "Armenia",
+      "lon": 43.38,
+      "lat": 38.49,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Iconium",
+      "realm": "seljuk",
+      "duchy": "Rum",
+      "kingdom": "Rum",
+      "lon": 32.48,
+      "lat": 37.87,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Ancyra",
+      "realm": "seljuk",
+      "duchy": "Rum",
+      "kingdom": "Rum",
+      "lon": 32.86,
+      "lat": 39.93,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Caesarea",
+      "realm": "seljuk",
+      "duchy": "Rum",
+      "kingdom": "Rum",
+      "lon": 35.49,
+      "lat": 38.73,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Aleppo",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 37.16,
+      "lat": 36.2,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Antioch",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 36.16,
+      "lat": 36.2,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Edessa",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 38.79,
+      "lat": 37.16,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Melitene",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 38.3,
+      "lat": 38.35,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Baghdad",
+      "realm": "seljuk",
+      "duchy": "Iraq",
+      "kingdom": "Iraq",
+      "lon": 44.36,
+      "lat": 33.31,
+      "terrain": "desert",
+      "dev": 5
+    },
+    {
+      "name": "Mosul",
+      "realm": "seljuk",
+      "duchy": "Iraq",
+      "kingdom": "Iraq",
+      "lon": 43.13,
+      "lat": 36.34,
+      "terrain": "desert",
+      "dev": 4
+    },
+    {
+      "name": "Isfahan",
+      "realm": "seljuk",
+      "duchy": "Persia",
+      "kingdom": "Persia",
+      "lon": 51.67,
+      "lat": 32.65,
+      "terrain": "desert",
+      "dev": 5
+    },
+    {
+      "name": "Hamadan",
+      "realm": "seljuk",
+      "duchy": "Persia",
+      "kingdom": "Persia",
+      "lon": 48.51,
+      "lat": 34.8,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Cairo",
+      "realm": "fatimid",
+      "duchy": "Egypt",
+      "kingdom": "Egypt",
+      "lon": 31.24,
+      "lat": 30.04,
+      "terrain": "desert",
+      "dev": 6
+    },
+    {
+      "name": "Alexandria",
+      "realm": "fatimid",
+      "duchy": "Egypt",
+      "kingdom": "Egypt",
+      "lon": 29.92,
+      "lat": 31.2,
+      "terrain": "desert",
+      "dev": 5
+    },
+    {
+      "name": "Damietta",
+      "realm": "fatimid",
+      "duchy": "Egypt",
+      "kingdom": "Egypt",
+      "lon": 31.81,
+      "lat": 31.42,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Jerusalem",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 35.22,
+      "lat": 31.78,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Acre",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 35.07,
+      "lat": 32.92,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Tyre",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 35.2,
+      "lat": 33.27,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Leon",
+      "realm": "leon",
+      "duchy": "Leon",
+      "kingdom": "Leon",
+      "lon": -5.57,
+      "lat": 42.6,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Oviedo",
+      "realm": "leon",
+      "duchy": "Leon",
+      "kingdom": "Leon",
+      "lon": -5.84,
+      "lat": 43.36,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Zamora",
+      "realm": "leon",
+      "duchy": "Leon",
+      "kingdom": "Leon",
+      "lon": -5.74,
+      "lat": 41.5,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Salamanca",
+      "realm": "leon",
+      "duchy": "Leon",
+      "kingdom": "Leon",
+      "lon": -5.66,
+      "lat": 40.97,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Burgos",
+      "realm": "leon",
+      "duchy": "Castile",
+      "kingdom": "Castile",
+      "lon": -3.7,
+      "lat": 42.34,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Palencia",
+      "realm": "leon",
+      "duchy": "Castile",
+      "kingdom": "Castile",
+      "lon": -4.53,
+      "lat": 42.01,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Valladolid",
+      "realm": "leon",
+      "duchy": "Castile",
+      "kingdom": "Castile",
+      "lon": -4.72,
+      "lat": 41.65,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Soria",
+      "realm": "leon",
+      "duchy": "Castile",
+      "kingdom": "Castile",
+      "lon": -2.47,
+      "lat": 41.77,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Avila",
+      "realm": "leon",
+      "duchy": "Castile",
+      "kingdom": "Castile",
+      "lon": -4.68,
+      "lat": 40.66,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Santiago",
+      "realm": "galicia",
+      "duchy": "Galicia",
+      "kingdom": "Galicia",
+      "lon": -8.54,
+      "lat": 42.88,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Lugo",
+      "realm": "galicia",
+      "duchy": "Galicia",
+      "kingdom": "Galicia",
+      "lon": -7.56,
+      "lat": 43.01,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Oporto",
+      "realm": "galicia",
+      "duchy": "Portucale",
+      "kingdom": "Galicia",
+      "lon": -8.61,
+      "lat": 41.15,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Braga",
+      "realm": "galicia",
+      "duchy": "Portucale",
+      "kingdom": "Galicia",
+      "lon": -8.42,
+      "lat": 41.55,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Pamplona",
+      "realm": "navarra",
+      "duchy": "Navarra",
+      "kingdom": "Navarra",
+      "lon": -1.64,
+      "lat": 42.81,
+      "terrain": "mountains",
+      "dev": 4
+    },
+    {
+      "name": "Estella",
+      "realm": "navarra",
+      "duchy": "Navarra",
+      "kingdom": "Navarra",
+      "lon": -2.03,
+      "lat": 42.67,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Tudela",
+      "realm": "navarra",
+      "duchy": "Navarra",
+      "kingdom": "Navarra",
+      "lon": -1.6,
+      "lat": 42.06,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Jaca",
+      "realm": "aragon",
+      "duchy": "Aragon",
+      "kingdom": "Aragon",
+      "lon": -0.55,
+      "lat": 42.57,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Huesca",
+      "realm": "aragon",
+      "duchy": "Aragon",
+      "kingdom": "Aragon",
+      "lon": -0.41,
+      "lat": 42.14,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Barbastro",
+      "realm": "aragon",
+      "duchy": "Aragon",
+      "kingdom": "Aragon",
+      "lon": 0.12,
+      "lat": 42.04,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Barcelona",
+      "realm": "barcelona",
+      "duchy": "Barcelona",
+      "kingdom": "Barcelona",
+      "lon": 2.17,
+      "lat": 41.39,
+      "terrain": "coast",
+      "dev": 6
+    },
+    {
+      "name": "Girona",
+      "realm": "barcelona",
+      "duchy": "Barcelona",
+      "kingdom": "Barcelona",
+      "lon": 2.82,
+      "lat": 41.98,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Tarragona",
+      "realm": "barcelona",
+      "duchy": "Barcelona",
+      "kingdom": "Barcelona",
+      "lon": 1.25,
+      "lat": 41.12,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Urgell",
+      "realm": "barcelona",
+      "duchy": "Urgell",
+      "kingdom": "Barcelona",
+      "lon": 1.46,
+      "lat": 42.36,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Toledo",
+      "realm": "toledo",
+      "duchy": "Toledo",
+      "kingdom": "Toledo",
+      "lon": -4.03,
+      "lat": 39.86,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Madrid",
+      "realm": "toledo",
+      "duchy": "Toledo",
+      "kingdom": "Toledo",
+      "lon": -3.7,
+      "lat": 40.42,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Talavera",
+      "realm": "toledo",
+      "duchy": "Toledo",
+      "kingdom": "Toledo",
+      "lon": -4.83,
+      "lat": 39.96,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Badajoz",
+      "realm": "badajoz",
+      "duchy": "Badajoz",
+      "kingdom": "Badajoz",
+      "lon": -6.97,
+      "lat": 38.88,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Merida",
+      "realm": "badajoz",
+      "duchy": "Badajoz",
+      "kingdom": "Badajoz",
+      "lon": -6.34,
+      "lat": 38.92,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Sevilla",
+      "realm": "sevilla",
+      "duchy": "Sevilla",
+      "kingdom": "Sevilla",
+      "lon": -5.98,
+      "lat": 37.39,
+      "terrain": "farmland",
+      "dev": 6
+    },
+    {
+      "name": "Cordoba",
+      "realm": "sevilla",
+      "duchy": "Cordoba",
+      "kingdom": "Sevilla",
+      "lon": -4.78,
+      "lat": 37.89,
+      "terrain": "farmland",
+      "dev": 5
+    },
+    {
+      "name": "Cadiz",
+      "realm": "sevilla",
+      "duchy": "Sevilla",
+      "kingdom": "Sevilla",
+      "lon": -6.29,
+      "lat": 36.53,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Huelva",
+      "realm": "sevilla",
+      "duchy": "Sevilla",
+      "kingdom": "Sevilla",
+      "lon": -6.94,
+      "lat": 37.26,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Granada",
+      "realm": "granada",
+      "duchy": "Granada",
+      "kingdom": "Granada",
+      "lon": -3.6,
+      "lat": 37.18,
+      "terrain": "mountains",
+      "dev": 5
+    },
+    {
+      "name": "Malaga",
+      "realm": "granada",
+      "duchy": "Granada",
+      "kingdom": "Granada",
+      "lon": -4.42,
+      "lat": 36.72,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Almeria",
+      "realm": "granada",
+      "duchy": "Almeria",
+      "kingdom": "Granada",
+      "lon": -2.46,
+      "lat": 36.84,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Valencia",
+      "realm": "valencia",
+      "duchy": "Valencia",
+      "kingdom": "Valencia",
+      "lon": -0.38,
+      "lat": 39.47,
+      "terrain": "farmland",
+      "dev": 5
+    },
+    {
+      "name": "Murcia",
+      "realm": "valencia",
+      "duchy": "Murcia",
+      "kingdom": "Valencia",
+      "lon": -1.13,
+      "lat": 37.99,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Denia",
+      "realm": "valencia",
+      "duchy": "Valencia",
+      "kingdom": "Valencia",
+      "lon": 0.11,
+      "lat": 38.84,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Zaragoza",
+      "realm": "zaragoza",
+      "duchy": "Zaragoza",
+      "kingdom": "Zaragoza",
+      "lon": -0.88,
+      "lat": 41.65,
+      "terrain": "desert",
+      "dev": 4
+    },
+    {
+      "name": "Calatayud",
+      "realm": "zaragoza",
+      "duchy": "Zaragoza",
+      "kingdom": "Zaragoza",
+      "lon": -1.64,
+      "lat": 41.35,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Teruel",
+      "realm": "zaragoza",
+      "duchy": "Zaragoza",
+      "kingdom": "Zaragoza",
+      "lon": -1.11,
+      "lat": 40.34,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Mallorca",
+      "realm": "mallorca",
+      "duchy": "Mallorca",
+      "kingdom": "Mallorca",
+      "lon": 2.65,
+      "lat": 39.57,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Ibiza",
+      "realm": "mallorca",
+      "duchy": "Mallorca",
+      "kingdom": "Mallorca",
+      "lon": 1.43,
+      "lat": 38.91,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Rome",
+      "realm": "papal",
+      "duchy": "Rome",
+      "kingdom": "Papal States",
+      "lon": 12.5,
+      "lat": 41.9,
+      "terrain": "hills",
+      "dev": 7
+    },
+    {
+      "name": "Viterbo",
+      "realm": "papal",
+      "duchy": "Rome",
+      "kingdom": "Papal States",
+      "lon": 12.1,
+      "lat": 42.42,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Ancona",
+      "realm": "papal",
+      "duchy": "Ancona",
+      "kingdom": "Papal States",
+      "lon": 13.52,
+      "lat": 43.62,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Perugia",
+      "realm": "papal",
+      "duchy": "Spoleto",
+      "kingdom": "Papal States",
+      "lon": 12.39,
+      "lat": 43.11,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Florence",
+      "realm": "tuscany",
+      "duchy": "Tuscany",
+      "kingdom": "Italy",
+      "lon": 11.25,
+      "lat": 43.77,
+      "terrain": "hills",
+      "dev": 6
+    },
+    {
+      "name": "Pisa",
+      "realm": "tuscany",
+      "duchy": "Tuscany",
+      "kingdom": "Italy",
+      "lon": 10.4,
+      "lat": 43.72,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Siena",
+      "realm": "tuscany",
+      "duchy": "Tuscany",
+      "kingdom": "Italy",
+      "lon": 11.33,
+      "lat": 43.32,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Venice",
+      "realm": "venice",
+      "duchy": "Venice",
+      "kingdom": "Italy",
+      "lon": 12.33,
+      "lat": 45.44,
+      "terrain": "marsh",
+      "dev": 7
+    },
+    {
+      "name": "Padua",
+      "realm": "venice",
+      "duchy": "Venice",
+      "kingdom": "Italy",
+      "lon": 11.88,
+      "lat": 45.41,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Verona",
+      "realm": "venice",
+      "duchy": "Verona",
+      "kingdom": "Italy",
+      "lon": 10.99,
+      "lat": 45.44,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Genoa",
+      "realm": "genoa",
+      "duchy": "Liguria",
+      "kingdom": "Italy",
+      "lon": 8.93,
+      "lat": 44.41,
+      "terrain": "coast",
+      "dev": 6
+    },
+    {
+      "name": "Ajaccio",
+      "realm": "genoa",
+      "duchy": "Corsica",
+      "kingdom": "Italy",
+      "lon": 8.74,
+      "lat": 41.92,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Cagliari",
+      "realm": "sardinia",
+      "duchy": "Cagliari",
+      "kingdom": "Sardinia",
+      "lon": 9.12,
+      "lat": 39.22,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Sassari",
+      "realm": "sardinia",
+      "duchy": "Torres",
+      "kingdom": "Sardinia",
+      "lon": 8.56,
+      "lat": 40.73,
+      "terrain": "hills",
+      "dev": 2
+    },
+    {
+      "name": "Palermo",
+      "realm": "sicily",
+      "duchy": "Sicily",
+      "kingdom": "Sicily",
+      "lon": 13.36,
+      "lat": 38.12,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Messina",
+      "realm": "sicily",
+      "duchy": "Sicily",
+      "kingdom": "Sicily",
+      "lon": 15.55,
+      "lat": 38.19,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Syracuse",
+      "realm": "sicily",
+      "duchy": "Sicily",
+      "kingdom": "Sicily",
+      "lon": 15.29,
+      "lat": 37.08,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Bari",
+      "realm": "apulia",
+      "duchy": "Apulia",
+      "kingdom": "Sicily",
+      "lon": 16.87,
+      "lat": 41.13,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Benevento",
+      "realm": "apulia",
+      "duchy": "Apulia",
+      "kingdom": "Sicily",
+      "lon": 14.78,
+      "lat": 41.13,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Taranto",
+      "realm": "apulia",
+      "duchy": "Apulia",
+      "kingdom": "Sicily",
+      "lon": 17.24,
+      "lat": 40.47,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Reggio",
+      "realm": "apulia",
+      "duchy": "Calabria",
+      "kingdom": "Sicily",
+      "lon": 15.65,
+      "lat": 38.11,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Cosenza",
+      "realm": "apulia",
+      "duchy": "Calabria",
+      "kingdom": "Sicily",
+      "lon": 16.25,
+      "lat": 39.3,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Naples",
+      "realm": "apulia",
+      "duchy": "Naples",
+      "kingdom": "Sicily",
+      "lon": 14.27,
+      "lat": 40.85,
+      "terrain": "coast",
+      "dev": 5
+    },
+    {
+      "name": "Tunis",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 10.18,
+      "lat": 36.8,
+      "terrain": "farmland",
+      "dev": 5
+    },
+    {
+      "name": "Kairouan",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 10.1,
+      "lat": 35.68,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Mahdia",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 11.06,
+      "lat": 35.5,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Sfax",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 10.76,
+      "lat": 34.74,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Algiers",
+      "realm": "algiers",
+      "duchy": "Maghreb",
+      "kingdom": "Maghreb",
+      "lon": 3.06,
+      "lat": 36.75,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Bougie",
+      "realm": "algiers",
+      "duchy": "Maghreb",
+      "kingdom": "Maghreb",
+      "lon": 5.08,
+      "lat": 36.75,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Fez",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -5,
+      "lat": 34.03,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Tangier",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -5.83,
+      "lat": 35.76,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Ceuta",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -5.32,
+      "lat": 35.89,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Sijilmasa",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -4.27,
+      "lat": 31.28,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Marrakesh",
+      "realm": "marrakesh",
+      "duchy": "Marrakesh",
+      "kingdom": "Morocco",
+      "lon": -7.99,
+      "lat": 31.63,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Aghmat",
+      "realm": "marrakesh",
+      "duchy": "Marrakesh",
+      "kingdom": "Morocco",
+      "lon": -7.85,
+      "lat": 31.42,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Tripoli",
+      "realm": "tripoli",
+      "duchy": "Tripolitania",
+      "kingdom": "Tripolitania",
+      "lon": 13.18,
+      "lat": 32.89,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Gabes",
+      "realm": "tripoli",
+      "duchy": "Tripolitania",
+      "kingdom": "Tripolitania",
+      "lon": 10.1,
+      "lat": 33.88,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Kiev",
+      "realm": "kiev",
+      "duchy": "Kiev",
+      "kingdom": "Rus",
+      "lon": 30.52,
+      "lat": 50.45,
+      "terrain": "plains",
+      "dev": 7
+    },
+    {
+      "name": "Chernigov",
+      "realm": "kiev",
+      "duchy": "Chernigov",
+      "kingdom": "Rus",
+      "lon": 31.29,
+      "lat": 51.49,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Pereyaslavl",
+      "realm": "kiev",
+      "duchy": "Pereyaslavl",
+      "kingdom": "Rus",
+      "lon": 31.45,
+      "lat": 50.07,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Vladimir-Volynsky",
+      "realm": "kiev",
+      "duchy": "Volhynia",
+      "kingdom": "Rus",
+      "lon": 24.32,
+      "lat": 50.85,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Halych",
+      "realm": "kiev",
+      "duchy": "Galicia",
+      "kingdom": "Rus",
+      "lon": 24.73,
+      "lat": 49.12,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Turov",
+      "realm": "kiev",
+      "duchy": "Turov",
+      "kingdom": "Rus",
+      "lon": 27.73,
+      "lat": 52.07,
+      "terrain": "marsh",
+      "dev": 2
+    },
+    {
+      "name": "Novgorod",
+      "realm": "novgorod",
+      "duchy": "Novgorod",
+      "kingdom": "Novgorod",
+      "lon": 31.27,
+      "lat": 58.52,
+      "terrain": "forest",
+      "dev": 5
+    },
+    {
+      "name": "Pskov",
+      "realm": "novgorod",
+      "duchy": "Pskov",
+      "kingdom": "Novgorod",
+      "lon": 28.33,
+      "lat": 57.82,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Ladoga",
+      "realm": "novgorod",
+      "duchy": "Novgorod",
+      "kingdom": "Novgorod",
+      "lon": 32.3,
+      "lat": 60,
+      "terrain": "taiga",
+      "dev": 2
+    },
+    {
+      "name": "Polotsk",
+      "realm": "polotsk",
+      "duchy": "Polotsk",
+      "kingdom": "Polotsk",
+      "lon": 28.78,
+      "lat": 55.49,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Vitebsk",
+      "realm": "polotsk",
+      "duchy": "Polotsk",
+      "kingdom": "Polotsk",
+      "lon": 30.2,
+      "lat": 55.19,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Smolensk",
+      "realm": "smolensk",
+      "duchy": "Smolensk",
+      "kingdom": "Smolensk",
+      "lon": 32.05,
+      "lat": 54.78,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Bryansk",
+      "realm": "smolensk",
+      "duchy": "Smolensk",
+      "kingdom": "Smolensk",
+      "lon": 34.36,
+      "lat": 53.24,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Vladimir",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 40.4,
+      "lat": 56.13,
+      "terrain": "forest",
+      "dev": 4
+    },
+    {
+      "name": "Suzdal",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 40.44,
+      "lat": 56.42,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Rostov",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 39.41,
+      "lat": 57.18,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Moscow",
+      "realm": "vladimir",
+      "duchy": "Moscow",
+      "kingdom": "Vladimir",
+      "lon": 37.62,
+      "lat": 55.75,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Tver",
+      "realm": "vladimir",
+      "duchy": "Tver",
+      "kingdom": "Vladimir",
+      "lon": 35.9,
+      "lat": 56.86,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Ryazan",
+      "realm": "ryazan",
+      "duchy": "Ryazan",
+      "kingdom": "Ryazan",
+      "lon": 39.74,
+      "lat": 54.63,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Murom",
+      "realm": "ryazan",
+      "duchy": "Ryazan",
+      "kingdom": "Ryazan",
+      "lon": 42.05,
+      "lat": 55.57,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Sharukan",
+      "realm": "cumania",
+      "duchy": "Cumania",
+      "kingdom": "Cumania",
+      "lon": 36.23,
+      "lat": 49.99,
+      "terrain": "steppe",
+      "dev": 2
+    },
+    {
+      "name": "Azov",
+      "realm": "cumania",
+      "duchy": "Cumania",
+      "kingdom": "Cumania",
+      "lon": 39.42,
+      "lat": 47.11,
+      "terrain": "steppe",
+      "dev": 2
+    },
+    {
+      "name": "Sarkel",
+      "realm": "cumania",
+      "duchy": "Cumania",
+      "kingdom": "Cumania",
+      "lon": 42.16,
+      "lat": 47.71,
+      "terrain": "steppe",
+      "dev": 2
+    },
+    {
+      "name": "Cherson",
+      "realm": "crimea",
+      "duchy": "Taurica",
+      "kingdom": "Crimea",
+      "lon": 33.52,
+      "lat": 44.61,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Caffa",
+      "realm": "crimea",
+      "duchy": "Taurica",
+      "kingdom": "Crimea",
+      "lon": 35.38,
+      "lat": 45.03,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Maghas",
+      "realm": "alania",
+      "duchy": "Alania",
+      "kingdom": "Alania",
+      "lon": 44.8,
+      "lat": 43.9,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Derbent",
+      "realm": "alania",
+      "duchy": "Derbent",
+      "kingdom": "Alania",
+      "lon": 48.29,
+      "lat": 42.06,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Thingvellir",
+      "realm": "iceland",
+      "duchy": "Iceland",
+      "kingdom": "Iceland",
+      "lon": -21.13,
+      "lat": 64.26,
+      "terrain": "volcanic",
+      "dev": 1
+    },
+    {
+      "name": "Vannes",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -2.76,
+      "lat": 47.66,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Dol",
+      "realm": "brittany",
+      "duchy": "Brittany",
+      "kingdom": "France",
+      "lon": -1.75,
+      "lat": 48.54,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Laval",
+      "realm": "anjou",
+      "duchy": "Maine",
+      "kingdom": "France",
+      "lon": -0.77,
+      "lat": 48.07,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Vendome",
+      "realm": "france",
+      "duchy": "Vendome",
+      "kingdom": "France",
+      "lon": 1.07,
+      "lat": 47.79,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Saintes",
+      "realm": "aquitaine",
+      "duchy": "Saintonge",
+      "kingdom": "France",
+      "lon": -0.63,
+      "lat": 45.75,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Cahors",
+      "realm": "aquitaine",
+      "duchy": "Quercy",
+      "kingdom": "France",
+      "lon": 1.44,
+      "lat": 44.45,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Albi",
+      "realm": "toulouse",
+      "duchy": "Albigeois",
+      "kingdom": "France",
+      "lon": 2.15,
+      "lat": 43.93,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Nimes",
+      "realm": "toulouse",
+      "duchy": "Nimes",
+      "kingdom": "France",
+      "lon": 4.36,
+      "lat": 43.84,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Valence",
+      "realm": "provence",
+      "duchy": "Valentinois",
+      "kingdom": "Arles",
+      "lon": 4.89,
+      "lat": 44.93,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Lyon",
+      "realm": "hre",
+      "duchy": "Lyonnais",
+      "kingdom": "Arles",
+      "lon": 4.84,
+      "lat": 45.76,
+      "terrain": "hills",
+      "dev": 5
+    },
+    {
+      "name": "Vienne",
+      "realm": "hre",
+      "duchy": "Viennois",
+      "kingdom": "Arles",
+      "lon": 4.87,
+      "lat": 45.52,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Grenoble",
+      "realm": "hre",
+      "duchy": "Dauphine",
+      "kingdom": "Arles",
+      "lon": 5.72,
+      "lat": 45.19,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Moulins",
+      "realm": "france",
+      "duchy": "Bourbon",
+      "kingdom": "France",
+      "lon": 3.33,
+      "lat": 46.57,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Utrecht",
+      "realm": "hre",
+      "duchy": "Utrecht",
+      "kingdom": "Germany",
+      "lon": 5.12,
+      "lat": 52.09,
+      "terrain": "marsh",
+      "dev": 4
+    },
+    {
+      "name": "Cambrai",
+      "realm": "hre",
+      "duchy": "Cambrai",
+      "kingdom": "Germany",
+      "lon": 3.24,
+      "lat": 50.18,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Tournai",
+      "realm": "hre",
+      "duchy": "Tournai",
+      "kingdom": "Germany",
+      "lon": 3.39,
+      "lat": 50.61,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Mainz",
+      "realm": "hre",
+      "duchy": "Mainz",
+      "kingdom": "Germany",
+      "lon": 8.27,
+      "lat": 50,
+      "terrain": "plains",
+      "dev": 5
+    },
+    {
+      "name": "Speyer",
+      "realm": "hre",
+      "duchy": "Palatinate",
+      "kingdom": "Germany",
+      "lon": 8.43,
+      "lat": 49.32,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Worms",
+      "realm": "hre",
+      "duchy": "Palatinate",
+      "kingdom": "Germany",
+      "lon": 8.36,
+      "lat": 49.63,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Ulm",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 9.99,
+      "lat": 48.4,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Freiburg",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 7.85,
+      "lat": 47.99,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Bern",
+      "realm": "hre",
+      "duchy": "Swabia",
+      "kingdom": "Germany",
+      "lon": 7.45,
+      "lat": 46.95,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Graz",
+      "realm": "hre",
+      "duchy": "Styria",
+      "kingdom": "Germany",
+      "lon": 15.44,
+      "lat": 47.07,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Bolzano",
+      "realm": "hre",
+      "duchy": "Tyrol",
+      "kingdom": "Italy",
+      "lon": 11.35,
+      "lat": 46.5,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Innsbruck",
+      "realm": "hre",
+      "duchy": "Tyrol",
+      "kingdom": "Germany",
+      "lon": 11.39,
+      "lat": 47.27,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Modena",
+      "realm": "hre",
+      "duchy": "Modena",
+      "kingdom": "Italy",
+      "lon": 10.93,
+      "lat": 44.65,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Parma",
+      "realm": "hre",
+      "duchy": "Parma",
+      "kingdom": "Italy",
+      "lon": 10.33,
+      "lat": 44.8,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Bologna",
+      "realm": "papal",
+      "duchy": "Romagna",
+      "kingdom": "Papal States",
+      "lon": 11.34,
+      "lat": 44.49,
+      "terrain": "plains",
+      "dev": 4
+    },
+    {
+      "name": "Lucca",
+      "realm": "tuscany",
+      "duchy": "Tuscany",
+      "kingdom": "Italy",
+      "lon": 10.51,
+      "lat": 43.84,
+      "terrain": "hills",
+      "dev": 4
+    },
+    {
+      "name": "Arezzo",
+      "realm": "tuscany",
+      "duchy": "Tuscany",
+      "kingdom": "Italy",
+      "lon": 11.88,
+      "lat": 43.46,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Orvieto",
+      "realm": "papal",
+      "duchy": "Spoleto",
+      "kingdom": "Papal States",
+      "lon": 12.11,
+      "lat": 42.72,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Salerno",
+      "realm": "apulia",
+      "duchy": "Salerno",
+      "kingdom": "Sicily",
+      "lon": 14.76,
+      "lat": 40.68,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Catanzaro",
+      "realm": "apulia",
+      "duchy": "Calabria",
+      "kingdom": "Sicily",
+      "lon": 16.59,
+      "lat": 38.91,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Coimbra",
+      "realm": "galicia",
+      "duchy": "Portucale",
+      "kingdom": "Galicia",
+      "lon": -8.43,
+      "lat": 40.21,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Lisbon",
+      "realm": "sevilla",
+      "duchy": "Lisboa",
+      "kingdom": "Sevilla",
+      "lon": -9.14,
+      "lat": 38.72,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Silves",
+      "realm": "sevilla",
+      "duchy": "Algarve",
+      "kingdom": "Sevilla",
+      "lon": -8.44,
+      "lat": 37.19,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Beja",
+      "realm": "sevilla",
+      "duchy": "Alentejo",
+      "kingdom": "Sevilla",
+      "lon": -7.86,
+      "lat": 38.02,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Cuenca",
+      "realm": "toledo",
+      "duchy": "Cuenca",
+      "kingdom": "Toledo",
+      "lon": -2.13,
+      "lat": 40.07,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Albarracin",
+      "realm": "zaragoza",
+      "duchy": "Albarracin",
+      "kingdom": "Zaragoza",
+      "lon": -1.44,
+      "lat": 40.41,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Calahorra",
+      "realm": "navarra",
+      "duchy": "Navarra",
+      "kingdom": "Navarra",
+      "lon": -1.97,
+      "lat": 42.3,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Lleida",
+      "realm": "zaragoza",
+      "duchy": "Urgell",
+      "kingdom": "Zaragoza",
+      "lon": 0.62,
+      "lat": 41.62,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Tortosa",
+      "realm": "zaragoza",
+      "duchy": "Tortosa",
+      "kingdom": "Zaragoza",
+      "lon": 0.52,
+      "lat": 40.81,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Hum",
+      "realm": "serbia",
+      "duchy": "Hum",
+      "kingdom": "Serbia",
+      "lon": 17.81,
+      "lat": 43.34,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Travunia",
+      "realm": "serbia",
+      "duchy": "Travunia",
+      "kingdom": "Serbia",
+      "lon": 18.34,
+      "lat": 42.71,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Syrmia",
+      "realm": "croatia",
+      "duchy": "Syrmia",
+      "kingdom": "Croatia",
+      "lon": 19.61,
+      "lat": 45,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Brod",
+      "realm": "croatia",
+      "duchy": "Slavonia",
+      "kingdom": "Croatia",
+      "lon": 18.02,
+      "lat": 45.16,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Targoviste",
+      "realm": "bulgaria",
+      "duchy": "Vlachia",
+      "kingdom": "Bulgaria",
+      "lon": 25.46,
+      "lat": 44.93,
+      "terrain": "hills",
+      "dev": 2
+    },
+    {
+      "name": "Suceava",
+      "realm": "bulgaria",
+      "duchy": "Moldavia",
+      "kingdom": "Bulgaria",
+      "lon": 26.26,
+      "lat": 47.65,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Constanta",
+      "realm": "bulgaria",
+      "duchy": "Dobruja",
+      "kingdom": "Bulgaria",
+      "lon": 28.65,
+      "lat": 44.17,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Skopje",
+      "realm": "bulgaria",
+      "duchy": "Macedonia",
+      "kingdom": "Bulgaria",
+      "lon": 21.43,
+      "lat": 42,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Ephesus",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 27.34,
+      "lat": 37.94,
+      "terrain": "coast",
+      "dev": 4
+    },
+    {
+      "name": "Philadelphia",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 28.52,
+      "lat": 38.35,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Dorylaeum",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 30.52,
+      "lat": 39.78,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Amorium",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 31.29,
+      "lat": 39.02,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Tyana",
+      "realm": "byzantium",
+      "duchy": "Anatolia",
+      "kingdom": "Anatolia",
+      "lon": 34.61,
+      "lat": 37.83,
+      "terrain": "plains",
+      "dev": 2
+    },
+    {
+      "name": "Theodosiopolis",
+      "realm": "byzantium",
+      "duchy": "Chaldia",
+      "kingdom": "Anatolia",
+      "lon": 41.27,
+      "lat": 39.9,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Sebasteia",
+      "realm": "seljuk",
+      "duchy": "Rum",
+      "kingdom": "Rum",
+      "lon": 37.02,
+      "lat": 39.75,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Manzikert",
+      "realm": "seljuk",
+      "duchy": "Armenia",
+      "kingdom": "Rum",
+      "lon": 42.54,
+      "lat": 39.15,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Amida",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 40.24,
+      "lat": 37.91,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Nisibis",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 41.22,
+      "lat": 37.07,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Harran",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 39.03,
+      "lat": 36.86,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Raqqa",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 39.01,
+      "lat": 35.95,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Homs",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 36.72,
+      "lat": 34.73,
+      "terrain": "desert",
+      "dev": 3
+    },
+    {
+      "name": "Hama",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 36.75,
+      "lat": 35.13,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Latakia",
+      "realm": "seljuk",
+      "duchy": "Syria",
+      "kingdom": "Syria",
+      "lon": 35.79,
+      "lat": 35.52,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Beirut",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 35.5,
+      "lat": 33.89,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Sidon",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 35.37,
+      "lat": 33.56,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Jaffa",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 34.75,
+      "lat": 32.05,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Ascalon",
+      "realm": "fatimid",
+      "duchy": "Palestine",
+      "kingdom": "Jerusalem",
+      "lon": 34.57,
+      "lat": 31.67,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Tlemcen",
+      "realm": "algiers",
+      "duchy": "Maghreb",
+      "kingdom": "Maghreb",
+      "lon": -1.32,
+      "lat": 34.88,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "Oran",
+      "realm": "algiers",
+      "duchy": "Maghreb",
+      "kingdom": "Maghreb",
+      "lon": -0.63,
+      "lat": 35.7,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Constantine",
+      "realm": "algiers",
+      "duchy": "Maghreb",
+      "kingdom": "Maghreb",
+      "lon": 6.61,
+      "lat": 36.36,
+      "terrain": "mountains",
+      "dev": 3
+    },
+    {
+      "name": "Biskra",
+      "realm": "algiers",
+      "duchy": "Zab",
+      "kingdom": "Maghreb",
+      "lon": 5.73,
+      "lat": 34.85,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Gafsa",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 8.78,
+      "lat": 34.42,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Tataouine",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 10.45,
+      "lat": 32.93,
+      "terrain": "desert",
+      "dev": 1
+    },
+    {
+      "name": "Sousse",
+      "realm": "tunis",
+      "duchy": "Ifriqiya",
+      "kingdom": "Ifriqiya",
+      "lon": 10.64,
+      "lat": 35.83,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Benghazi",
+      "realm": "tripoli",
+      "duchy": "Cyrenaica",
+      "kingdom": "Tripolitania",
+      "lon": 20.07,
+      "lat": 32.12,
+      "terrain": "desert",
+      "dev": 2
+    },
+    {
+      "name": "Sirte",
+      "realm": "tripoli",
+      "duchy": "Tripolitania",
+      "kingdom": "Tripolitania",
+      "lon": 16.59,
+      "lat": 31.21,
+      "terrain": "desert",
+      "dev": 1
+    },
+    {
+      "name": "Derna",
+      "realm": "tripoli",
+      "duchy": "Cyrenaica",
+      "kingdom": "Tripolitania",
+      "lon": 22.64,
+      "lat": 32.77,
+      "terrain": "desert",
+      "dev": 1
+    },
+    {
+      "name": "Meknes",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -5.55,
+      "lat": 33.89,
+      "terrain": "plains",
+      "dev": 3
+    },
+    {
+      "name": "Rabat",
+      "realm": "fez",
+      "duchy": "Morocco",
+      "kingdom": "Morocco",
+      "lon": -6.84,
+      "lat": 34.02,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Taroudant",
+      "realm": "marrakesh",
+      "duchy": "Sous",
+      "kingdom": "Morocco",
+      "lon": -8.88,
+      "lat": 30.47,
+      "terrain": "desert",
+      "dev": 1
+    },
+    {
+      "name": "Yaroslavl",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 39.87,
+      "lat": 57.63,
+      "terrain": "forest",
+      "dev": 3
+    },
+    {
+      "name": "Nizhny Novgorod",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 44,
+      "lat": 56.33,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Vologda",
+      "realm": "novgorod",
+      "duchy": "Novgorod",
+      "kingdom": "Novgorod",
+      "lon": 39.89,
+      "lat": 59.22,
+      "terrain": "taiga",
+      "dev": 1
+    },
+    {
+      "name": "Karelia",
+      "realm": "novgorod",
+      "duchy": "Novgorod",
+      "kingdom": "Novgorod",
+      "lon": 30.79,
+      "lat": 61.79,
+      "terrain": "taiga",
+      "dev": 1
+    },
+    {
+      "name": "Velikiye Luki",
+      "realm": "smolensk",
+      "duchy": "Smolensk",
+      "kingdom": "Smolensk",
+      "lon": 30.52,
+      "lat": 56.34,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Novgorod-Seversky",
+      "realm": "kiev",
+      "duchy": "Chernigov",
+      "kingdom": "Rus",
+      "lon": 33.27,
+      "lat": 51.99,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Kursk",
+      "realm": "kiev",
+      "duchy": "Chernigov",
+      "kingdom": "Rus",
+      "lon": 36.19,
+      "lat": 51.73,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Voronezh",
+      "realm": "cumania",
+      "duchy": "Cumania",
+      "kingdom": "Cumania",
+      "lon": 39.21,
+      "lat": 51.67,
+      "terrain": "steppe",
+      "dev": 1
+    },
+    {
+      "name": "Belgorod",
+      "realm": "kiev",
+      "duchy": "Chernigov",
+      "kingdom": "Rus",
+      "lon": 36.59,
+      "lat": 50.6,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Galich",
+      "realm": "vladimir",
+      "duchy": "Kostroma",
+      "kingdom": "Vladimir",
+      "lon": 42.35,
+      "lat": 58.38,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Uglich",
+      "realm": "vladimir",
+      "duchy": "Vladimir",
+      "kingdom": "Vladimir",
+      "lon": 38.33,
+      "lat": 57.53,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Torzhok",
+      "realm": "novgorod",
+      "duchy": "Novgorod",
+      "kingdom": "Novgorod",
+      "lon": 34.97,
+      "lat": 57.04,
+      "terrain": "forest",
+      "dev": 2
+    },
+    {
+      "name": "Aberdeen",
+      "realm": "scotland",
+      "duchy": "Moray",
+      "kingdom": "Scotland",
+      "lon": -2.09,
+      "lat": 57.15,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Dumbarton",
+      "realm": "scotland",
+      "duchy": "Strathclyde",
+      "kingdom": "Scotland",
+      "lon": -4.57,
+      "lat": 55.95,
+      "terrain": "hills",
+      "dev": 3
+    },
+    {
+      "name": "St Davids",
+      "realm": "wales",
+      "duchy": "Deheubarth",
+      "kingdom": "Wales",
+      "lon": -5.27,
+      "lat": 51.88,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Caernarfon",
+      "realm": "wales",
+      "duchy": "Gwynedd",
+      "kingdom": "Wales",
+      "lon": -4.27,
+      "lat": 53.14,
+      "terrain": "mountains",
+      "dev": 2
+    },
+    {
+      "name": "Galway",
+      "realm": "connacht",
+      "duchy": "Connacht",
+      "kingdom": "Connacht",
+      "lon": -9.05,
+      "lat": 53.27,
+      "terrain": "coast",
+      "dev": 2
+    },
+    {
+      "name": "Limerick",
+      "realm": "munster",
+      "duchy": "Munster",
+      "kingdom": "Munster",
+      "lon": -8.63,
+      "lat": 52.66,
+      "terrain": "farmland",
+      "dev": 3
+    },
+    {
+      "name": "Waterford",
+      "realm": "leinster",
+      "duchy": "Leinster",
+      "kingdom": "Leinster",
+      "lon": -7.11,
+      "lat": 52.26,
+      "terrain": "coast",
+      "dev": 3
+    },
+    {
+      "name": "Kalmar",
+      "realm": "sweden",
+      "duchy": "Gotaland",
+      "kingdom": "Sweden",
+      "lon": 16.36,
+      "lat": 56.66,
+      "terrain": "coast",
+      "dev": 3
+    }
+  ]
+}

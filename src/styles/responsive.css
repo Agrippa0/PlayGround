@@ -1,0 +1,154 @@
+/* ==========================================================================
+   Responsive layout and touch affordances
+   ========================================================================== */
+@media (max-width: 1260px) {
+  .stat-chip:nth-child(4), .stat-chip:nth-child(5) { display: none; }
+  .tb-ruler-copy strong { max-width: 130px; overflow: hidden; text-overflow: ellipsis; }
+  .side-panel { width: clamp(330px, 33vw, 420px); }
+}
+
+@media (max-width: 1120px) {
+  .title-grid { grid-template-columns: 1fr 1fr; }
+  .stat-chip:nth-child(3) { display: none; }
+  .tb-date { display: none; }
+  .tb-stats { overflow-x: auto; scrollbar-width: none; }
+  .tb-stats::-webkit-scrollbar { display: none; }
+  .bb-facts { display: none; }
+
+  .game-body { grid-template-columns: 72px minmax(0, 1fr); }
+  .side-panel.open {
+    position: fixed;
+    top: var(--topbar-h);
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    width: min(440px, 94vw);
+    box-shadow: -14px 0 42px rgba(0, 0, 0, .7);
+    animation: panel-slide .18s ease;
+  }
+  @keyframes panel-slide { from { transform: translateX(26px); opacity: .4; } to { transform: none; opacity: 1; } }
+  .rail-btn span { font-size: 8px; }
+}
+
+@media (max-width: 940px) {
+  .title-grid { grid-template-columns: 1fr; width: min(680px, 100%); }
+  .title-lore { display: none; }
+  .realm-cards { max-height: 236px; }
+  .title-logo { font-size: clamp(26px, 7vw, 46px); }
+  .title-content { gap: 16px; }
+  .tb-ruler { display: none; }
+  .tb-brand-copy strong { max-width: 92px; overflow: hidden; text-overflow: ellipsis; }
+  .tb-actions .icon-btn:nth-child(3) { display: none; }
+}
+
+@media (max-width: 760px) {
+  :root { --topbar-h: 56px; }
+  body { font-size: 14px; }
+  .topbar { min-height: var(--topbar-h); }
+  .tb-brand { padding: 5px 8px; gap: 6px; }
+  .tb-brand .coat { --coat-size: 34px; }
+  .tb-brand-copy em { display: none; }
+  .tb-brand-copy strong { font-size: 10px; max-width: 76px; }
+  .stat-chip { padding: 0 8px; gap: 5px; }
+  .stat-chip .stat-ico { width: 14px; height: 14px; }
+  .stat-chip strong { font-size: 11px; }
+  .stat-chip em { font-size: 7px; }
+  .stat-chip i { font-size: 7.5px; }
+  .tb-right { gap: 5px; padding: 0 7px; }
+  .tb-clock { gap: 3px; }
+  .clock-btn { width: 28px; height: 28px; }
+  .clock-btn.tiny { display: none; }
+  .speed-pips { display: none; }
+  .tb-actions { gap: 3px; }
+  .tb-actions .icon-btn { width: 28px; height: 28px; }
+  .tb-actions .icon-btn:nth-child(4) { display: none; }
+
+  .game-body { grid-template-columns: 58px minmax(0, 1fr); }
+  .side-rail { padding: 5px 3px; }
+  .rail-btn { min-height: 44px; }
+  .rail-btn span { display: none; }
+  .rail-mark b { display: none; }
+  .rail-btn .ico { width: 20px; height: 20px; }
+  .rail-btn.active::before { left: -4px; }
+
+  .map-shell { grid-template-rows: minmax(0, 1fr) 50px; }
+  .map-modes { max-width: calc(100% - 54px); top: 6px; left: 6px; gap: 2px; }
+  .map-mode { padding: 4px 5px; }
+  .map-mode span { display: none; }
+  .map-mode .ico { width: 14px; height: 14px; }
+  .map-zoombox { top: 6px; right: 6px; }
+  .map-legend { display: none; }
+  .compass { display: none; }
+  .army-hint { top: 44px; max-width: calc(100% - 20px); font-size: 10px; }
+  .county-tooltip { display: none !important; }
+  .bottom-bar { padding: 4px 6px; gap: 4px; }
+  .bb-county, .bb-war { padding: 3px 6px; gap: 6px; }
+  .bb-copy strong { font-size: 10.5px; }
+  .bb-copy em { font-size: 8px; }
+  .bb-hint { padding: 0 4px; font-size: 9px; }
+  .bb-army span { display: none; }
+  .bb-war strong { font-size: 10px; }
+  .mini-score { width: 44px; }
+
+  .panel-head { padding: 9px; gap: 8px; }
+  .panel-emblem { width: 36px; height: 36px; }
+  .panel-emblem .coat, .panel-emblem .avatar { --avatar-size: 34px; --coat-size: 34px; }
+  .panel-titles h2 { font-size: 13px; }
+  .panel-titles p { font-size: 9.5px; }
+  .panel-section { padding: 10px; }
+  .action-grid { grid-template-columns: 1fr; }
+
+  .title-content { padding: 16px 12px 22px; justify-content: flex-start; }
+  .title-header { margin-top: 4px; }
+  .title-tagline { font-size: 12px; }
+  .title-footer { flex-wrap: wrap; gap: 6px; font-size: 8px; padding-bottom: 8px; }
+  .realm-cards { grid-template-columns: 1fr; max-height: 260px; }
+  .realm-picker { padding: 12px; }
+  .picker-heading { align-items: center; }
+  .sd-stats { grid-template-columns: 1fr 1fr; }
+
+  .match-grid, .cb-grid, .task-grid, .help-grid { grid-template-columns: 1fr; }
+  .family-grid { grid-template-columns: 1fr 1fr; }
+  .vitals { grid-template-columns: 1fr 1fr; }
+  .stat-tile-grid.four { grid-template-columns: 1fr 1fr; }
+  .stat-tile-grid.three { grid-template-columns: 1fr 1fr; }
+  .title-create-list, .cb-grid { gap: 5px; }
+  .war-declare-head { gap: 7px; }
+  .war-declare-side em { font-size: 8px; }
+  .war-declare-head .war-vs .ico { width: 16px; height: 16px; }
+  .toast-layer { left: 10px; right: 10px; bottom: 10px; align-items: stretch; }
+  .toast { width: 100%; }
+  .modal-layer { padding: 8px; }
+  .modal-head-copy h2 { font-size: 14px; }
+  .modal-emblem { width: 34px; height: 34px; }
+  .modal-emblem > .ico { width: 22px; height: 22px; }
+}
+
+@media (max-width: 480px) {
+  .stat-chip:nth-child(2) { display: none; }
+  .tb-actions .icon-btn:nth-child(2) { display: none; }
+  .side-panel.open { width: 100vw; }
+  .title-logo { font-size: 22px; letter-spacing: 0; }
+  .title-eyebrow { font-size: 8px; letter-spacing: .18em; }
+  .title-rule span { width: 70px; }
+  .realm-card { min-height: 42px; }
+  .picker-actions .btn-start { width: 100%; }
+  .picker-actions { gap: 6px; }
+  .bb-hint { display: none; }
+  .bb-war { margin-left: auto; }
+  .action-grid .btn { font-size: 8px; }
+  .gameover-stats { gap: 10px; }
+}
+
+@media (max-height: 760px) and (min-width: 941px) {
+  .title-content { gap: 12px; padding-top: 16px; padding-bottom: 16px; }
+  .title-logo { font-size: clamp(26px, 4.2vw, 52px); }
+  .title-tagline { display: none; }
+  .lore-card { padding: 16px; }
+  .lore-list { display: none; }
+  .realm-cards { max-height: 205px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

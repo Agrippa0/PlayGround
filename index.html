@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1013">
+  <title>Crown &amp; Conquest — A Medieval Realm</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23111619'/%3E%3Cpath d='M3 5h2v2H3zm4-2h2v2H7zm4 2h2v2h-2zM3 8h10v4H3z' fill='%23e4c06c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Title / realm selection -->
+    <section id="title-screen" class="screen title-screen" aria-label="Title screen">
+      <canvas id="title-map" aria-hidden="true"></canvas>
+      <div class="title-shade"></div>
+      <div class="title-grain"></div>
+      <div class="title-content">
+        <header class="title-header">
+          <div class="title-rule"><span></span><i></i><span></span></div>
+          <p class="title-eyebrow">Anno Domini MLXVI</p>
+          <h1 class="title-logo">CROWN <em>&amp;</em> CONQUEST</h1>
+          <p class="title-tagline">A dynasty is built in a single lifetime — and undone in a single night.</p>
+        </header>
+        <div class="title-grid">
+          <div class="title-lore">
+            <div class="lore-card">
+              <div class="lore-icon" id="lore-icon"></div>
+              <h3>The Year of Our Lord 1066</h3>
+              <p>Three kings claim the English crown. The Normans sharpen their swords across the narrow sea. In the east, the Seljuk rides against the Romans, and the old empires tremble.</p>
+              <p>You are a ruler in this age of iron and faith. Govern your council, bind your vassals with oaths and fear, marry for power, and press your claims with steel.</p>
+              <ul class="lore-list">
+                <li><b>Rule.</b> Appoint a council, pass laws, raise castles and towns.</li>
+                <li><b>Scheme.</b> Weave alliances, fabricate claims, and silence rivals.</li>
+                <li><b>Conquer.</b> Muster levies, besiege castles, and dictate peace.</li>
+                <li><b>Endure.</b> Marry, beget heirs, and keep your dynasty alive.</li>
+              </ul>
+              <div class="lore-omens">
+                <span><b>442</b><i>counties</i></span>
+                <span><b>71</b><i>realms</i></span>
+                <span><b>5</b><i>faiths</i></span>
+                <span><b>1066</b><i>Anno Domini</i></span>
+              </div>
+              <p class="lore-quote">“The crown is a heavy thing, and every lord beneath it dreams of wearing it.”</p>
+            </div>
+          </div>
+          <div class="realm-picker">
+            <div class="picker-heading">
+              <span class="picker-kicker">Choose your coronation</span>
+              <h2>Take the Throne</h2>
+            </div>
+            <div id="realm-cards" class="realm-cards" role="listbox" aria-label="Select a realm"></div>
+            <div id="selected-realm-detail" class="selected-realm-detail"></div>
+            <div class="picker-actions">
+              <button id="start-game" class="btn btn-primary btn-start" data-action="start-game">
+                <span class="btn-glyph" id="start-glyph"></span><span>Start</span>
+              </button>
+              <button id="continue-game" class="btn btn-ghost" data-action="continue-game" hidden>Continue Reign</button>
+              <button class="btn btn-ghost" data-action="open-help" id="title-help">How to Play</button>
+            </div>
+            <p class="picker-footnote">Autosaves to this browser. Your realm remembers.</p>
+          </div>
+        </div>
+        <footer class="title-footer">
+          <span>Natural Earth geography · public domain</span>
+          <span class="title-sep">✦</span>
+          <span>Pixel cartography · 442 counties · 71 realms</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Game -->
+    <div id="game-screen" class="screen game-screen" hidden>
+      <header id="topbar" class="topbar" aria-label="Realm summary"></header>
+      <div class="game-body">
+        <nav id="side-rail" class="side-rail" aria-label="Sections"></nav>
+        <main id="map-shell" class="map-shell">
+          <div id="map-viewport" class="map-viewport">
+            <canvas id="map-canvas" aria-label="Map of medieval Europe"></canvas>
+            <div id="map-hud" class="map-hud">
+              <div class="map-modes" id="map-modes"></div>
+              <div class="map-zoombox">
+                <button class="icon-btn" data-action="zoom-in" title="Zoom in">+</button>
+                <button class="icon-btn" data-action="zoom-out" title="Zoom out">−</button>
+                <button class="icon-btn" data-action="zoom-fit" title="Reset view">⌂</button>
+              </div>
+              <div id="map-legend" class="map-legend"></div>
+              <div id="army-hint" class="army-hint" hidden></div>
+              <div class="compass" aria-hidden="true"><span>N</span><i></i></div>
+              <div id="county-tooltip" class="county-tooltip" hidden></div>
+            </div>
+          </div>
+          <div id="bottom-bar" class="bottom-bar"></div>
+        </main>
+        <aside id="side-panel" class="side-panel" aria-label="Details">
+          <div id="panel-head" class="panel-head"></div>
+          <div id="panel-body" class="panel-body"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="modal-layer" class="modal-layer" hidden>
+      <div id="modal-backdrop" class="modal-backdrop" data-action="close-modal"></div>
+      <div id="modal" class="modal" role="dialog" aria-modal="true"></div>
+    </div>
+    <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+    <div id="tooltip" class="floating-tooltip" hidden></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
