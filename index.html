@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101510" />
+  <link rel="icon" href="data:," />
+  <title>Lowborn — A Life in the Making</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--ink:#eee9dc;--muted:#a5a795;--dim:#777e6b;--bg:#101510;--panel:#1a211a;--panel2:#20291f;--line:#354031;--gold:#e4bd72;--green:#a5bd87;--rust:#cc8762;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 50% -20%,#2c3828 0%,#171e17 38%,var(--bg) 78%);color:var(--ink);font-family:var(--sans);min-height:100vh} button{font:inherit;color:inherit;cursor:pointer} .shell{max-width:1180px;margin:auto;padding:28px 32px 48px}
+    header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14;padding:0 0 22px;margin-bottom:30px}.brand{display:flex;align-items:center;gap:13px}.sigil{width:42px;height:42px;border:1px solid #bca46a66;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:var(--serif);font-size:23px;background:#d9b66d0c;box-shadow:0 0 28px #d9b66d0d}.brand-name{font-family:var(--serif);font-size:20px;letter-spacing:.04em}.brand-tag{font-size:10px;color:var(--dim);letter-spacing:.19em;text-transform:uppercase;margin-top:3px}.header-right{display:flex;align-items:center;gap:18px}.season{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.season:before{content:'◌';color:var(--gold);margin-right:8px;font-size:15px;vertical-align:-1px}.save-state{font-size:11px;color:#859378;display:flex;align-items:center;gap:7px}.save-state i{width:6px;height:6px;border-radius:50%;background:#a5bd87;box-shadow:0 0 8px #a5bd87}
+    .intro{display:flex;justify-content:space-between;align-items:end;margin:0 0 23px}.eyebrow{font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:9px}.intro h1{font:600 clamp(28px,4vw,40px)/1.12 var(--serif);margin:0;letter-spacing:-.02em}.intro p{color:var(--muted);font-size:13px;line-height:1.55;margin:9px 0 0;max-width:530px}.rank-chip{display:flex;align-items:center;gap:10px;border:1px solid #bfa06454;background:#d7ad5410;padding:10px 14px;border-radius:5px;color:var(--gold);font-size:12px;white-space:nowrap}.rank-icon{font-size:18px}
+    .layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(270px,.86fr);gap:18px;align-items:start}.left-col,.right-col{display:grid;gap:18px}.card{background:linear-gradient(145deg,#20281f,#192019 72%);border:1px solid #ffffff12;border-radius:7px;box-shadow:0 18px 60px #00000014}.work-card{overflow:hidden;position:relative;min-height:355px}.landscape{height:170px;position:relative;overflow:hidden;background:linear-gradient(180deg,#202b27 0%,#344234 66%,#4a4b32 100%)}.landscape:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#11181400 35%,#1d2419 100%);z-index:2}.sun{position:absolute;top:31px;right:17%;width:43px;height:43px;border-radius:50%;background:#d7bc7980;box-shadow:0 0 40px 12px #d7bc7923}.ridge{position:absolute;bottom:2px;left:-4%;width:110%;height:90px;background:#293629;clip-path:polygon(0 60%,9% 51%,17% 56%,27% 28%,35% 49%,43% 23%,52% 55%,62% 35%,70% 59%,81% 33%,90% 51%,100% 30%,100% 100%,0 100%)}.ridge.back{bottom:20px;background:#364331;opacity:.8;transform:scaleX(-1);clip-path:polygon(0 70%,13% 48%,25% 63%,36% 25%,46% 52%,59% 21%,72% 54%,84% 31%,100% 58%,100% 100%,0 100%)}.tree{position:absolute;bottom:27px;width:10px;height:48px;background:#212a20;z-index:1}.tree:before{content:'';position:absolute;width:37px;height:49px;left:-14px;top:-24px;background:#202c23;clip-path:polygon(50% 0,100% 75%,67% 67%,96% 100%,4% 100%,33% 67%,0 75%)}.t1{left:16%;transform:scale(.75)}.t2{left:77%;transform:scale(1.05)}.t3{left:88%;transform:scale(.58)}.hut{position:absolute;bottom:31px;left:40%;width:54px;height:37px;background:#25271d;z-index:1}.hut:before{content:'';position:absolute;left:-9px;top:-19px;border-left:36px solid transparent;border-right:36px solid transparent;border-bottom:23px solid #28271d}.hut:after{content:'';position:absolute;left:22px;bottom:0;width:10px;height:20px;background:#111713}.landscape-label{position:absolute;z-index:3;left:24px;bottom:17px;font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#d9d4bf}.work-content{padding:21px 24px 23px}.work-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.work-title{font:600 23px var(--serif);margin:0 0 7px}.work-description{margin:0;color:var(--muted);font-size:12px;line-height:1.6;max-width:490px}.work-count{font:500 18px var(--serif);color:var(--gold);text-align:right;white-space:nowrap}.work-count span{display:block;color:var(--dim);font:10px var(--sans);text-transform:uppercase;letter-spacing:.12em;margin-top:3px}.work-button{margin-top:19px;width:100%;border:1px solid #c6a96066;background:linear-gradient(180deg,#c59f4d,#a98138);color:#171a13;border-radius:4px;padding:13px 15px;font-weight:700;font-size:12px;letter-spacing:.13em;text-transform:uppercase;box-shadow:0 4px 20px #c79d3b1a;transition:.18s}.work-button:hover{filter:brightness(1.12);transform:translateY(-1px)}.work-button:active{transform:translateY(1px)}.work-button:disabled{opacity:.55;cursor:default;transform:none}.button-sub{display:block;font-size:10px;letter-spacing:.03em;text-transform:none;font-weight:500;opacity:.8;margin-top:3px}
+    .event-card{padding:20px 22px;border-color:#c49c534f;background:linear-gradient(145deg,#2c2a1e,#201f19);animation:appear .32s ease-out}.event-kicker{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:10px;text-transform:uppercase;letter-spacing:.18em;margin-bottom:10px}.event-kicker:before{content:'✦';font-size:13px}.event-card h2{font:600 21px var(--serif);margin:0 0 8px}.event-card p{color:#c3bdab;font-size:12px;line-height:1.7;margin:0 0 15px}.event-actions{display:flex;gap:9px;flex-wrap:wrap}.action-primary,.action-secondary{border-radius:4px;padding:10px 15px;font-size:11px;font-weight:700;letter-spacing:.06em;border:1px solid #c7a355;background:#b89142;color:#1c1d15}.action-secondary{background:transparent;color:#c6c1ae;border-color:#ffffff30}.action-primary:hover{background:#d2ae61}.action-secondary:hover{border-color:#bca16c;color:var(--ink)}.roll-result{margin:12px 0 0;padding:11px 13px;background:#ffffff08;border-left:2px solid var(--gold);color:var(--ink);font-size:12px;line-height:1.5}.roll-result.success{border-color:var(--green)}.roll-result.fail{border-color:var(--rust)}
+    .stats-card{padding:19px 20px}.section-title{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:var(--dim);margin:0 0 15px}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{border:1px solid #ffffff0d;border-radius:4px;padding:12px;background:#ffffff04}.stat-label{color:var(--dim);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.stat-value{font:600 22px var(--serif);margin-top:6px}.stat-note{font-size:10px;color:#8f9885;margin-top:3px}.coin{color:var(--gold)}.determination{color:#c6a87c}.standing{color:var(--green)}.progress-card{padding:19px 20px}.progress-heading{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.progress-heading .section-title{margin:0}.progress-number{font-size:11px;color:var(--gold)}.track{height:5px;background:#0e140e;border-radius:6px;overflow:hidden}.track-fill{height:100%;width:0;background:linear-gradient(90deg,#aa8440,#e4bd72);border-radius:6px;transition:width .3s}.progress-caption{display:flex;justify-content:space-between;color:var(--dim);font-size:10px;margin-top:8px}.journal{padding:19px 20px}.journal-list{display:grid;gap:13px;max-height:215px;overflow:auto}.journal-entry{display:grid;grid-template-columns:31px 1fr;gap:10px;align-items:start}.entry-mark{width:28px;height:28px;display:grid;place-items:center;background:#d1ad5d12;border:1px solid #d1ad5d25;border-radius:50%;color:var(--gold);font-size:12px}.entry-copy{font-size:11px;color:#c0c3b4;line-height:1.5}.entry-copy time{display:block;font-size:9px;color:#777f70;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}.empty-journal{font-size:11px;color:var(--dim);line-height:1.6}.footer{display:flex;justify-content:space-between;align-items:center;color:#747b6d;font-size:10px;margin-top:20px;padding:0 2px}.reset-button{background:none;border:0;color:#7e8477;font-size:10px;text-decoration:underline;text-underline-offset:3px;padding:8px}.reset-button:hover{color:#d39a82}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#263024;border:1px solid #a5bd8750;border-radius:4px;padding:11px 15px;font-size:12px;color:#dce7d1;opacity:0;pointer-events:none;transition:.25s;z-index:9}.toast.show{opacity:1;transform:translate(-50%,0)}@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:760px){.shell{padding:20px 16px 35px}.layout{grid-template-columns:1fr}.right-col{grid-template-columns:1fr 1fr}.journal{grid-column:1/-1}.intro{align-items:flex-start}.rank-chip{margin-top:4px}.work-card{min-height:0}.header-right{gap:9px}.season{font-size:9px}.save-state{font-size:0}.save-state i{width:7px;height:7px}}
+    @media(max-width:480px){.shell{padding:15px 12px 28px}header{margin-bottom:22px;padding-bottom:15px}.brand-name{font-size:17px}.brand-tag{font-size:8px}.sigil{width:36px;height:36px}.season{letter-spacing:.08em}.intro{display:block}.intro h1{font-size:31px}.rank-chip{display:inline-flex;margin-top:15px}.right-col{grid-template-columns:1fr}.journal{grid-column:auto}.landscape{height:145px}.work-content{padding:18px}.work-title{font-size:21px}.work-count{font-size:16px}.event-card{padding:18px}.footer{font-size:9px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand"><div class="sigil">L</div><div><div class="brand-name">Lowborn</div><div class="brand-tag">A life in the making</div></div></div>
+      <div class="header-right"><div class="season" id="season">Late autumn · Year 1</div><div class="save-state"><i></i> Saved</div></div>
+    </header>
+    <section class="intro">
+      <div><div class="eyebrow">A small life, a long road</div><h1 id="headline">No one knows your name.</h1><p id="subhead">The road is cold, the days are long. Still, there is work to be done—and perhaps, somewhere ahead, a place for you.</p></div>
+      <div class="rank-chip"><span class="rank-icon" id="rankIcon">♧</span><span id="rankName">Nobody</span></div>
+    </section>
+    <main class="layout">
+      <div class="left-col">
+        <section class="card work-card">
+          <div class="landscape"><div class="sun"></div><div class="ridge back"></div><div class="ridge"></div><div class="tree t1"></div><div class="tree t2"></div><div class="tree t3"></div><div class="hut"></div><div class="landscape-label" id="placeLabel">The old road · outskirts</div></div>
+          <div class="work-content"><div class="work-top"><div><h2 class="work-title" id="workTitle">Make yourself useful</h2><p class="work-description" id="workDescription">You gather fallen branches and clear stones from the roadside. It is not much, but it gives your hands something to do.</p></div><div class="work-count" id="workCount">0<span>days worked</span></div></div><button class="work-button" id="workButton" type="button">Work<span class="button-sub" id="buttonSub">A little effort is better than none.</span></button></div>
+        </section>
+        <section class="card event-card" id="eventCard" hidden></section>
+      </div>
+      <aside class="right-col">
+        <section class="card stats-card"><h2 class="section-title">What you carry</h2><div class="stats-grid"><div class="stat"><div class="stat-label">Stone coins</div><div class="stat-value coin" id="coins">0</div><div class="stat-note" id="coinNote">Nothing in your purse</div></div><div class="stat"><div class="stat-label">Determination</div><div class="stat-value determination" id="determination">0</div><div class="stat-note">Hard days endured</div></div><div class="stat"><div class="stat-label">Standing</div><div class="stat-value standing" id="standing">Unknown</div><div class="stat-note">How the world sees you</div></div><div class="stat"><div class="stat-label">Days lived</div><div class="stat-value" id="days">0</div><div class="stat-note">One day at a time</div></div></div></section>
+        <section class="card progress-card"><div class="progress-heading"><h2 class="section-title" id="progressTitle">A name of your own</h2><span class="progress-number" id="progressNumber">0 / 10</span></div><div class="track"><div class="track-fill" id="progressFill"></div></div><div class="progress-caption"><span id="progressLeft">Days of honest effort</span><span id="progressRight">Next: Beggar</span></div></section>
+        <section class="card journal"><h2 class="section-title">From your journal</h2><div class="journal-list" id="journal"></div></section>
+      </aside>
+    </main>
+    <div class="footer"><span>Your story is saved on this device.</span><button class="reset-button" id="resetButton" type="button">Begin again</button></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    (() => {
+      const KEY = 'lowborn-save-v1';
+      const fresh = () => ({ rank:'nobody', coins:0, determination:0, totalDays:0, nobodyDays:0, beggarDays:0, event:'locked', logs:[], farmhandDays:0 });
+      let state;
+      try { state = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { state = fresh(); }
+      const $ = id => document.getElementById(id);
+      const descriptions = {
+        nobody:["You gather fallen branches and clear stones from the roadside. It is not much, but it gives your hands something to do.","A traveler leaves a broken crate behind. You split the boards for kindling and keep your head down.","You sweep mud from the inn's doorstep. The keeper says nothing, but at least no one drives you away."],
+        beggar:["You find a sheltered corner by the market gate and ask passersby for a small kindness. Most hurry on; a few spare a coin.","The market is busy today. You hold out your hand beneath the eaves and watch the town pass by.","Rain sends people scurrying beneath their hoods. You keep your place and wait for a gentler face."],
+        farmhand:["You rise before the sun to turn the landlord's hard earth. Your hands ache, but there is a warm meal waiting at dusk.","You mend a fence along the north pasture. The landowner nods once—work well done needs no speech.","You carry sheaves to the barn as the evening light turns the fields to gold."]
+      };
+      const addLog = (text, icon='·') => { state.logs.unshift({text, icon, day:state.totalDays}); state.logs = state.logs.slice(0,7); };
+      const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+      function render(){
+        const rank=state.rank;
+        $('rankName').textContent=rank==='nobody'?'Nobody':rank==='beggar'?'Beggar':'Farmhand';
+        $('rankIcon').textContent=rank==='nobody'?'♧':rank==='beggar'?'◈':'✦';
+        $('headline').textContent=rank==='nobody'?'No one knows your name.':rank==='beggar'?'The town knows your face.':'You have a place at the table.';
+        $('subhead').textContent=rank==='nobody'?'The road is cold, the days are long. Still, there is work to be done—and perhaps, somewhere ahead, a place for you.':rank==='beggar'?'A few stone coins weigh in your pocket. It is a small start, but the world has begun to notice you.':'A roof over your head. A meal at dusk. For now, honest work is enough—and tomorrow may hold more.';
+        $('workTitle').textContent=rank==='nobody'?'Make yourself useful':rank==='beggar'?'Ask at the market gate':'Work the landlord’s fields';
+        $('workDescription').textContent=descriptions[rank][state.totalDays%descriptions[rank].length];
+        $('placeLabel').textContent=rank==='farmhand'?'The lower fields · Alderstead':rank==='beggar'?'The market gate · Greybridge':'The old road · outskirts';
+        $('workCount').innerHTML=`${rank==='nobody'?state.nobodyDays:rank==='beggar'?state.beggarDays:state.farmhandDays}<span>${rank==='nobody'?'days worked':rank==='beggar'?'days begging':'days in the fields'}</span>`;
+        $('coins').textContent=state.coins;
+        $('coinNote').textContent=state.coins===0?'Nothing in your purse':state.coins===1?'A single stone coin':`${state.coins} stone coins saved`;
+        $('determination').textContent=state.determination;
+        $('standing').textContent=rank==='nobody'?'Unknown':rank==='beggar'?'Recognized':'Employed';
+        $('days').textContent=state.totalDays;
+        const count=rank==='nobody'?state.nobodyDays:state.beggarDays;
+        const max=rank==='nobody'?10:15;
+        $('progressTitle').textContent=rank==='nobody'?'A name of your own':rank==='beggar'?'A chance at something better':'A steady life';
+        $('progressNumber').textContent=rank==='farmhand'?`${state.farmhandDays} days`:`${Math.min(count,max)} / ${max}`;
+        $('progressFill').style.width=rank==='farmhand'?'100%':`${Math.min(100,count/max*100)}%`;
+        $('progressLeft').textContent=rank==='nobody'?'Days of honest effort':rank==='beggar'?'Days at the market':'Shelter & supper earned';
+        $('progressRight').textContent=rank==='nobody'?'Next: Beggar':rank==='beggar'?(state.event==='locked'?'Next: A landowner’s notice':state.event==='refused'?'The road is still open':'A new beginning'):'Next: Whatever you make of it';
+        $('buttonSub').textContent=rank==='nobody'?`${Math.max(0,10-state.nobodyDays)} more ${10-state.nobodyDays===1?'day':'days'} until the town takes notice.`:rank==='beggar'?'+1 stone coin · +1 determination':'+2 stone coins · +1 determination';
+        $('workButton').disabled=state.event==='pending'||state.event==='rolling';
+        renderEvent(); renderJournal(); persist();
+      }
+      function renderEvent(){
+        const box=$('eventCard');
+        if(state.event==='locked'||state.event==='complete'){box.hidden=true;return;}
+        box.hidden=false;
+        if(state.event==='pending'){
+          box.innerHTML=`<div class="event-kicker">A notice on the market wall</div><h2>Seasonal hands wanted</h2><p>A landowner at Alderstead is hiring for the harvest. “Strong backs wanted,” the handbill says. “Shelter and supper provided.” It is a hard life, but it could be a way off the street.</p><div class="event-actions"><button class="action-primary" id="agreeButton">Take your chance</button><button class="action-secondary" id="refuseButton">Not today</button></div>`;
+          $('agreeButton').onclick=()=>{state.event='rolling';addLog('You step forward to answer the landowner’s notice.','!');render();};
+          $('refuseButton').onclick=()=>{state.event='refused';addLog('You let the opportunity pass—for now, the road remains yours.','·');render();toast('You can keep working. The road is still open.');};
+        } else if(state.event==='rolling'){
+          box.innerHTML=`<div class="event-kicker">A test of nerve</div><h2>Will you be chosen?</h2><p>The landowner looks you over, then gestures to a stack of sacks. Prove you have the grit for a season’s work. Roll above 50 to earn the place. Your determination is the strength you have built day by day—and failure will cost you all of it.</p><div class="event-actions"><button class="action-primary" id="rollButton">Roll for your future <span aria-hidden="true">↗</span></button><button class="action-secondary" id="stepBackButton">Step back</button></div>`;
+          $('rollButton').onclick=rollForWork;
+          $('stepBackButton').onclick=()=>{state.event='pending';render();};
+        } else if(state.event==='refused'){
+          box.innerHTML=`<div class="event-kicker">The chance remains</div><h2>The notice is still there</h2><p>You chose not to answer just yet. When you feel ready, you can still take your chance at Alderstead—or keep making your own way here.</p><div class="event-actions"><button class="action-primary" id="reconsiderButton">Answer the notice</button><button class="action-secondary" id="leaveNoticeButton">Leave it be</button></div>`;
+          $('reconsiderButton').onclick=()=>{state.event='pending';render();};
+          $('leaveNoticeButton').onclick=()=>{state.event='dismissed';render();toast('You have chosen your own road.');};
+        } else if(state.event==='failed'){
+          box.innerHTML=`<div class="event-kicker">A hard answer</div><h2>Not this time</h2><p>The landowner turns you away. Your determination has fallen to zero, but you can build it back with honest effort. The notice will stay up a little longer.</p><div class="event-actions"><button class="action-primary" id="tryAgainButton">Try your luck again</button><button class="action-secondary" id="leaveAfterFailButton">Keep working</button></div>`;
+          $('tryAgainButton').onclick=()=>{state.event='rolling';render();};
+          $('leaveAfterFailButton').onclick=()=>{state.event='dismissed';render();toast('You return to the market gate.');};
+        } else if(state.event==='dismissed'){
+          box.innerHTML=`<div class="event-kicker">A road not taken</div><h2>You make your own way</h2><p>The landowner has found other hands. The town is still full of small chances, and you are a little better prepared for the next one.</p>`;
+        }
+      }
+      function renderJournal(){
+        const el=$('journal');
+        if(!state.logs.length){el.innerHTML='<div class="empty-journal">Your story starts with the next small thing you do.</div>';return;}
+        el.innerHTML=state.logs.map(x=>`<div class="journal-entry"><div class="entry-mark">${x.icon}</div><div class="entry-copy"><time>Day ${x.day}</time>${escapeHTML(x.text)}</div></div>`).join('');
+      }
+      function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+      function work(){
+        if(state.event==='pending'||state.event==='rolling')return;
+        state.totalDays++;state.determination++;
+        if(state.rank==='nobody'){
+          state.nobodyDays++;
+          addLog(['You put in another day’s effort, though no one thinks to thank you.','You work until dusk. It is a small thing, but you keep going.','Another day behind you. You have not given up.'][state.nobodyDays%3]);
+          if(state.nobodyDays>=10){state.rank='beggar';state.beggarDays=0;state.coins=0;addLog('The town’s folk begin to recognize you. You have become a beggar, and the first coin is finally within reach.','✦');toast('New standing: Beggar. You can now earn stone coins.');}
+        } else if(state.rank==='beggar'){
+          state.beggarDays++;state.coins++;
+          addLog(`You spend the day at the market gate and earn 1 stone coin.`, '◈');
+          if(state.beggarDays>=15&&state.event==='locked'){state.event='pending';addLog('A hiring notice has gone up: Alderstead needs seasonal farmhands.','!');toast('A new opportunity has appeared.');}
+        } else {
+          state.farmhandDays++;state.coins+=2;
+          addLog('A full day in the fields earns you 2 stone coins, shelter, and supper.','✦');
+          if(state.farmhandDays%10===0)toast('A full ten days of steady work. You are building a life.');
+        }
+        render();
+      }
+      function rollForWork(){
+        const roll=Math.floor(Math.random()*100)+1;
+        if(roll>50){state.rank='farmhand';state.event='complete';state.farmhandDays=0;addLog(`Your roll was ${roll}. The landowner takes you on: shelter, supper, and honest work await.`, '✦');render();toast('You’re hired! A new chapter begins.');}
+        else{const lost=state.determination;state.determination=0;state.event='failed';addLog(`Your roll was ${roll}. The landowner turns you away. You lose all ${lost} determination, but the road is not closed.`, '×');render();toast(`The chance slipped away. ${lost} determination lost.`);}
+      }
+      let toastTimer;function toast(text){const el=$('toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
+      $('workButton').addEventListener('click',work);
+      $('resetButton').addEventListener('click',()=>{if(confirm('Begin a new life? This will erase your saved story on this device.')){state=fresh();persist();render();toast('A new life begins.');}});
+      render();
+    })();
+  </script>
+</body>
+</html>
